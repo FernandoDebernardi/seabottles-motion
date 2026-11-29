@@ -141,6 +141,46 @@
       "metricool_uuid_ig": "4426219202042544780",
       "metricool_uuid_tt": "7695269006792411371",
       "metricool": "programado 22/11/2026: TikTok 10:00, Instagram y Facebook Reel 10:30, publicación automática"
+    },
+    {
+      "numero": 16,
+      "fecha_publicacion": "2026-12-11",
+      "archivo": "videos/arcilla-2026-12-11-16.mp4",
+      "metricool_uuid_ig": null,
+      "metricool_uuid_tt": null,
+      "metricool": "programado 29/11/2026: TikTok 10:00, Instagram y Facebook Reel 10:30, publicación automática"
+    },
+    {
+      "numero": 17,
+      "fecha_publicacion": "2026-12-14",
+      "archivo": "videos/arcilla-2026-12-14-17.mp4",
+      "metricool_uuid_ig": null,
+      "metricool_uuid_tt": null,
+      "metricool": "programado 29/11/2026: TikTok 10:00, Instagram y Facebook Reel 10:30, publicación automática"
+    },
+    {
+      "numero": 18,
+      "fecha_publicacion": "2026-12-15",
+      "archivo": "videos/arcilla-2026-12-15-18.mp4",
+      "metricool_uuid_ig": null,
+      "metricool_uuid_tt": null,
+      "metricool": "programado 29/11/2026: TikTok 10:00, Instagram y Facebook Reel 10:30, publicación automática"
+    },
+    {
+      "numero": 19,
+      "fecha_publicacion": "2026-12-16",
+      "archivo": "videos/arcilla-2026-12-16-19.mp4",
+      "metricool_uuid_ig": null,
+      "metricool_uuid_tt": null,
+      "metricool": "programado 29/11/2026: TikTok 10:00, Instagram y Facebook Reel 10:30, publicación automática"
+    },
+    {
+      "numero": 20,
+      "fecha_publicacion": "2026-12-17",
+      "archivo": "videos/arcilla-2026-12-17-20.mp4",
+      "metricool_uuid_ig": null,
+      "metricool_uuid_tt": null,
+      "metricool": "programado 29/11/2026: TikTok 10:00, Instagram y Facebook Reel 10:30, publicación automática"
     }
   ],
   "notas": "Cada entrada de 'hechos' = {numero, fecha_publicacion, archivo, metricool_uuid_ig, metricool_uuid_tt}",
@@ -158,6 +198,20 @@
       "metricool": "programada 22/11/2026 20:00: historias IG+FB y TikTok",
       "metricool_uuid_historias": "-6826537934123940954",
       "metricool_uuid_tt": "-4984018133680437989"
+    },
+    {
+      "fecha": "2026-12-11",
+      "archivo": "videos/arcilla-historia-2026-12-11.mp4",
+      "videos": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "metricool": "programada 29/11/2026 20:00: historias IG+FB y TikTok",
+      "metricool_uuid_historias": null,
+      "metricool_uuid_tt": null
     }
   ]
 }

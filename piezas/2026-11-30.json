@@ -1,0 +1,13 @@
+{
+  "texto": "Ya es noviembre, casi diciembre, tantas mareas y olas hemos vivido este año, cómo te fue a ti?",
+  "mar_clave": "amor",
+  "pais": "Paraguay",
+  "bandera": "🇵🇾",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "crema", "sello": "none", "tinta": "grafito", "cordel": "none", "etiqueta": "none"},
+  "origen": "Lanzada desde Paraguay",
+  "clima": "despejado",
+  "momento": "noche",
+  "respuesta": {"texto": "Por acá fue un año de mudanzas y de aprender a cocinar. Cierro noviembre más tranquilo de lo que empecé enero.", "pais": "Estados Unidos", "bandera_codigo": "us"},
+  "animo": "media",
+  "semilla": "2026-11-30:zw934dkgg2h2"
+}

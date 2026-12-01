@@ -1,0 +1,13 @@
+{
+  "texto": "Aprender es divertido, no sé por qué a veces se me hace tan tedioso, si cuando me pongo a aprender algo de verdad se vuelve chevere y motivante",
+  "mar_clave": "pensamientos",
+  "pais": "Colombia",
+  "bandera": "🇨🇴",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "crema", "sello": "none", "tinta": "grafito", "cordel": "none", "etiqueta": "none"},
+  "origen": "Lanzada desde Colombia",
+  "clima": "lluvia",
+  "momento": "dia",
+  "respuesta": {"texto": "Me pasa igual con la guitarra: me cuesta sentarme, pero cuando empiezo se me van las horas sin darme cuenta.", "pais": "Chile", "bandera_codigo": "cl"},
+  "animo": "media",
+  "semilla": "2026-12-01:x6fm4xh278jv"
+}

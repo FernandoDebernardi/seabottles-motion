@@ -1,0 +1,13 @@
+{
+  "texto": "Cuéntame algo extraño que te haya pasado",
+  "mar_clave": "secretos",
+  "pais": "Estados Unidos",
+  "bandera": "🇺🇸",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "crema", "sello": "pais", "tinta": "grafito", "cordel": "lazoazul", "etiqueta": "beagle"},
+  "origen": "Lanzada desde Estados Unidos",
+  "clima": "despejado",
+  "momento": "dia",
+  "respuesta": {"texto": "Una vez me crucé tres veces en el mismo día con la misma señora, en tres barrios distintos de la ciudad.", "pais": "Argentina", "bandera_codigo": "ar"},
+  "animo": "media",
+  "semilla": "2026-12-02:prkmj5ktkrv2"
+}

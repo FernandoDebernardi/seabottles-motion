@@ -43,7 +43,7 @@ Por qué: ninguna red detecta el texto escrito con IA, pero sí bajan el alcance
 | Enlace | "seabottles.org" o "El enlace está en la bio" en 1 de cada 2 | seabottles.org en 1 de cada 2 | "en la bio" en 1 de cada 3 |
 | Primer comentario | una pregunta distinta a la del texto o un dato extra; nunca hashtags | opcional | opcional |
 
-Pool de hashtags (2 o 3, nunca el mismo grupo dos días seguidos): #mensajeenunabotella #mensajesanonimos #seabottles #escribir #cartasanonimas #cartasquenoenvie #escrituraterapeutica #desconocidos #notasanonimas; solo en la serie animada: #arcilla #claymation.
+Pool de hashtags (2 o 3, nunca el mismo grupo dos días seguidos): #mensajeenunabotella #mensajesanonimos #seabottles #escribir #cartasanonimas #cartasquenoenvie #desconocidos #notasanonimas; solo en la serie animada: #arcilla #claymation.
 
 Cierres permitidos (en 3 de cada 10 posts, ningún cierre):
 - Una pregunta concreta que no se conteste con una palabra.

@@ -1,0 +1,23 @@
+{
+  "titulo": "A message in a bottle",
+  "etiqueta_desde": "sent from",
+  "texto": "It’s 2 a.m. and I’m awake for no reason. Whoever finds this: what’s keeping you up tonight?",
+  "mar_clave": "recuerdos",
+  "mar": "Sea of Memories",
+  "pais": "Argentina",
+  "bandera": "🇦🇷",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "crema", "sello": "botella", "tinta": "mar", "cordel": "lazoazul", "etiqueta": "corazon"},
+  "origen": "Cast from Argentina",
+  "frase_cierre": "A bottle always reaches someone.",
+  "clima": "despejado",
+  "momento": "dia",
+  "respuesta": {
+    "texto": "Last night it was the rain on my window. I counted the drops until I lost count, and then it was morning.",
+    "pais": "India",
+    "bandera_codigo": "in",
+    "encabezado": "This is how someone from India might reply",
+    "pie": "The bottle set sail from Argentina."
+  },
+  "animo": "calma",
+  "semilla": "2026-12-03:kvndc8hmf727"
+}

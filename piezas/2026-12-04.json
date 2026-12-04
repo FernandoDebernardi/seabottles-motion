@@ -1,0 +1,13 @@
+{
+  "texto": "¿Jugamos a que me cuentas un secreto y yo te cuento otro?",
+  "mar_clave": "suenos",
+  "pais": "Colombia",
+  "bandera": "🇨🇴",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "crema", "sello": "none", "tinta": "grafito", "cordel": "none", "etiqueta": "gato"},
+  "origen": "Lanzada desde Colombia",
+  "clima": "lluvia",
+  "momento": "dia",
+  "respuesta": {"texto": "Va, empiezo yo: todavía duermo con la luz del pasillo encendida. Ahora te toca a ti.", "pais": "Brasil", "bandera_codigo": "br"},
+  "animo": "juguetona",
+  "semilla": "2026-12-04:wdjqqch935m7"
+}

@@ -1,0 +1,13 @@
+{
+  "texto": "Te acomodas en tu viaje y empiezas a disfrutar..y sin embargo sientas nostalgia de tu hogar te ha pasado?",
+  "mar_clave": "suenos",
+  "pais": "Chile",
+  "bandera": "🇨🇱",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "crema", "sello": "none", "tinta": "grafito", "cordel": "none", "etiqueta": "sobre"},
+  "origen": "Lanzada desde Chile",
+  "clima": "despejado",
+  "momento": "noche",
+  "respuesta": {"texto": "Me pasó en un viaje largo: a la semana extrañaba el café de mi casa y el ruido de mi calle por la mañana.", "pais": "Colombia", "bandera_codigo": "co"},
+  "animo": "calma",
+  "semilla": "2026-12-05:q9jtgrmxmk97"
+}

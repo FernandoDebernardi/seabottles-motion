@@ -83,5 +83,10 @@
   "pieza": "2026-12-04",
   "pista": "juguetona-01",
   "animo": "juguetona"
+ },
+ {
+  "pieza": "2026-12-05",
+  "pista": "calma-01",
+  "animo": "calma"
  }
 ]

@@ -196,41 +196,46 @@
       "numero": 21,
       "fecha_publicacion": "2026-12-18",
       "archivo": "videos/arcilla-2026-12-18-21.mp4",
-      "metricool_uuid_ig": null,
-      "metricool_uuid_tt": null,
-      "metricool": "programado 06/12/2026: TikTok ~10:00, Instagram Reel y Facebook Reel ~10:30 (separados), publicación automática"
+      "metricool_uuid_ig": "8064666898680268945",
+      "metricool_uuid_tt": "-630724885452403832",
+      "metricool": "programado 06/12/2026: TikTok 09:49, Facebook 10:38, Instagram 10:41 (Reels de IG y FB por separado), publicación automática, declarado IA",
+      "metricool_uuid_fb": "9096278069577272648"
     },
     {
       "numero": 22,
       "fecha_publicacion": "2026-12-21",
       "archivo": "videos/arcilla-2026-12-21-22.mp4",
-      "metricool_uuid_ig": null,
-      "metricool_uuid_tt": null,
-      "metricool": "programado 06/12/2026: TikTok ~10:00, Instagram Reel y Facebook Reel ~10:30 (separados), publicación automática"
+      "metricool_uuid_ig": "704496315414889225",
+      "metricool_uuid_tt": "911757448938405980",
+      "metricool": "programado 06/12/2026: TikTok 10:13, Facebook 10:26, Instagram 10:44 (Reels de IG y FB por separado), publicación automática, declarado IA",
+      "metricool_uuid_fb": "-5437019388608362214"
     },
     {
       "numero": 23,
       "fecha_publicacion": "2026-12-22",
       "archivo": "videos/arcilla-2026-12-22-23.mp4",
-      "metricool_uuid_ig": null,
-      "metricool_uuid_tt": null,
-      "metricool": "programado 06/12/2026: TikTok ~10:00, Instagram Reel y Facebook Reel ~10:30 (separados), publicación automática"
+      "metricool_uuid_ig": "-4879292837562986667",
+      "metricool_uuid_tt": "2153191286021311277",
+      "metricool": "programado 06/12/2026: TikTok 09:47, Facebook 10:16, Instagram 10:23 (Reels de IG y FB por separado), publicación automática, declarado IA",
+      "metricool_uuid_fb": "-3063846681787217741"
     },
     {
       "numero": 24,
       "fecha_publicacion": "2026-12-23",
       "archivo": "videos/arcilla-2026-12-23-24.mp4",
-      "metricool_uuid_ig": null,
-      "metricool_uuid_tt": null,
-      "metricool": "programado 06/12/2026: TikTok ~10:00, Instagram Reel y Facebook Reel ~10:30 (separados), publicación automática"
+      "metricool_uuid_ig": "363840708475438229",
+      "metricool_uuid_tt": "7304208602047726875",
+      "metricool": "programado 06/12/2026: TikTok 10:11, Facebook 10:27, Instagram 10:43 (Reels de IG y FB por separado), publicación automática, declarado IA",
+      "metricool_uuid_fb": "820519620463313203"
     },
     {
       "numero": 25,
       "fecha_publicacion": "2026-12-24",
       "archivo": "videos/arcilla-2026-12-24-25.mp4",
-      "metricool_uuid_ig": null,
-      "metricool_uuid_tt": null,
-      "metricool": "programado 06/12/2026: TikTok ~10:00, Instagram Reel y Facebook Reel ~10:30 (separados), publicación automática"
+      "metricool_uuid_ig": "7121239523703342051",
+      "metricool_uuid_tt": "-2394432436952415731",
+      "metricool": "programado 06/12/2026: TikTok 09:46, Instagram 10:21, Facebook 10:33 (Reels de IG y FB por separado), publicación automática, declarado IA",
+      "metricool_uuid_fb": "5035613646926857521"
     }
   ],
   "notas": "Cada entrada de 'hechos' = {numero, fecha_publicacion, archivo, metricool_uuid_ig, metricool_uuid_tt}",
@@ -273,7 +278,9 @@
         24,
         25
       ],
-      "metricool": "programada 06/12/2026 ~20:00: historias IG+FB y TikTok"
+      "metricool": "programada 06/12/2026: historias IG+FB 19:52 y TikTok 20:07",
+      "metricool_uuid_historias": "-2637898838076799243",
+      "metricool_uuid_tt": "-8837816942154790040"
     }
   ]
 }

@@ -27,3 +27,20 @@ Videos cortos (15–20 s), verticales 9:16, estética de arcilla (piezas de Recr
 | 20 | ¿De qué país vino esta botella? | La botella recorre el globo; la respuesta se revela al final | Llegan botellas de muchos países (invita a comentar) | Mapa de países |
 
 Orden de producción: el de `estado.json` → `orden` (1, 2, 5, 6, 3 primero; después funciones; al final juegos).
+
+## Guiones 21–30 (agregados el 06/12/2026, cuando se terminó la lista de 20)
+
+Mismas reglas que los anteriores: gancho humano en el cuadro 0, una sola idea, solo funciones reales (según las preguntas frecuentes de la app), sin cifras infladas, nada romántico, cierre con «Súmate y lanza tu primera botella» + seabottles.org.
+
+| # | Gancho (cuadro 0) | Qué pasa | Qué aprende quien no conoce la red | Pantalla real de la app |
+|---|---|---|---|---|
+| 21 | ¿Quién encendió hoy el faro? | Un faro sobre las rocas amanece apagado; alguien llega y lo enciende; un matasellos muestra de qué ciudad vino la luz | En «La arena», el faro se enciende cada día; se ve la ciudad y el país, nunca quién fue | — |
+| 22 | Hoy el tema es la lluvia. ¿Qué escribirías? | Llueve sobre la playa; una mano escribe una línea; aparecen notas de otros países con su matasellos | «Reseñas del mundo»: un tema por día, una línea tuya, y las de otros de a tres, sin nombres | — |
+| 23 | ¿Cómo estará el mar donde va tu botella? | La botella navega de noche; cambia el cielo, la luna, cruza un barco y salta un pez | Mientras tu botella flota puedes asomarte a su mar, pero el mar no dice dónde está | — |
+| 24 | Una playa a oscuras. Enciende el fuego | Una fogata se enciende y la luz descubre de a poco el agua, un madero, las estrellas; el mar deja una botella | «La orilla»: un juego de a ratos, sin puntos ni forma de perder, que termina en una botella para leer | — |
+| 25 | ¿Y si un desconocido te dijera «esto me llegó»? | Alguien lee una botella en una playa; una luz cruza el mar hasta quien la escribió, en otra orilla | «Resonar»: quien escribió se entera de que sus palabras llegaron, sin saber quién ni cuántos | — |
+| 26 | Cuando tu botella se hunde, el mar te escribe | La botella termina su viaje y baja despacio; arriba aparece una tarjeta con los días que navegó | La despedida del mar: cuenta el viaje con un sí o un no, nunca con números de personas | — |
+| 27 | Un sello por cada país que te respondió | Llegan respuestas de distintas orillas y en un cuaderno se van pegando sellos | Los sellos del mar son solo para ti: sin total ni comparación con nadie | — |
+| 28 | ¿Cuál de estas dos botellas es más antigua? | Dos botellas llegan juntas a la arena; se elige una y aparece la fecha en que zarpó | Juego «¿Cuál es más antigua?», sin puntaje ni racha (invita a comentar) | — |
+| 29 | ¿Te acuerdas de lo que leíste hace un año? | Una botella vuelve con la marea, una sola vez, con una línea dorada | «La marea que recuerda»: una botella que resonó en ti vuelve al año, sin avisos ni insignias | — |
+| 30 | ¿Cabe lo que sientes en una nota corta? | Una mano escribe y el papel se recorta hasta quedar del tamaño de una nota | Las botellas son notas breves (de 15 a 800 caracteres): el mar es de lecturas calmas | — |

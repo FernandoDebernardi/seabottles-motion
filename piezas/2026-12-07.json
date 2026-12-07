@@ -1,0 +1,13 @@
+{
+  "texto": "Te gustan las plantas? Las mías hoy tienen hojas nuevas y me emociona",
+  "mar_clave": "vida",
+  "pais": "Estados Unidos",
+  "bandera": "🇺🇸",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "crema", "sello": "pais", "tinta": "grafito", "cordel": "none", "etiqueta": "beagle"},
+  "origen": "Lanzada desde Estados Unidos",
+  "clima": "despejado",
+  "momento": "dia",
+  "respuesta": {"texto": "Las mías son unas suculentas en la ventana. Cuando les sale una hoja nueva también me quedo mirándolas un rato.", "pais": "Chile", "bandera_codigo": "cl"},
+  "animo": "media",
+  "semilla": "2026-12-07:dkt62mh833qd"
+}

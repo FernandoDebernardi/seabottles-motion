@@ -88,5 +88,10 @@
   "pieza": "2026-12-05",
   "pista": "calma-01",
   "animo": "calma"
+ },
+ {
+  "pieza": "2026-12-07",
+  "pista": "media-04",
+  "animo": "media"
  }
 ]

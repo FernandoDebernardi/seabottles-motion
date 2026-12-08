@@ -1,0 +1,13 @@
+{
+  "texto": "El olor de la tierra mojada me trae paz . Voy a dormir maravillosamente está noche",
+  "mar_clave": "pensamientos",
+  "pais": "Argentina",
+  "bandera": "🇦🇷",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "crema", "sello": "none", "tinta": "grafito", "cordel": "red", "etiqueta": "none"},
+  "origen": "Lanzada desde Argentina",
+  "clima": "despejado",
+  "momento": "dia",
+  "respuesta": {"texto": "Aquí también llovió esta tarde y abrí la ventana solo para sentir ese olor. Que descanses.", "pais": "Chile", "bandera_codigo": "cl"},
+  "animo": "calma",
+  "semilla": "2026-12-08:78g3qmdc7vrp"
+}

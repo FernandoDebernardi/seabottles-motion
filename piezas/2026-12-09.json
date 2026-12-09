@@ -1,0 +1,13 @@
+{
+  "texto": "Dime algo que te gustaría que te dijeran pero nadie se atreve a decirte",
+  "mar_clave": "secretos",
+  "pais": "Colombia",
+  "bandera": "🇨🇴",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "crema", "sello": "none", "tinta": "grafito", "cordel": "none", "etiqueta": "gato"},
+  "origen": "Lanzada desde Colombia",
+  "clima": "lluvia",
+  "momento": "atardecer",
+  "respuesta": {"texto": "Que lo estás haciendo mejor de lo que crees. Te lo digo yo, que no te conozco y no tengo por qué mentirte.", "pais": "Chile", "bandera_codigo": "cl"},
+  "animo": "calma",
+  "semilla": "2026-12-09:r99p8skwvfvk"
+}

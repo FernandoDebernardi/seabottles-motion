@@ -1,0 +1,23 @@
+{
+  "titulo": "A message in a bottle",
+  "etiqueta_desde": "sent from",
+  "texto": "Hello to whoever is reading this. Its my first time using this so I hope everyone is happy and healthy. I love making friends.\nIs there anyone like me",
+  "mar_clave": "pensamientos",
+  "mar": "Sea of Thoughts",
+  "pais": "India",
+  "bandera": "🇮🇳",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "cuadros", "sello": "luna", "tinta": "grafito", "cordel": "yute", "etiqueta": "luna"},
+  "origen": "Cast from India",
+  "frase_cierre": "Write without a name. Someone, far away, will read it.",
+  "clima": "despejado",
+  "momento": "noche",
+  "respuesta": {
+    "texto": "Hi from India too. It's my first time here as well, and yes, I'd love a new friend. I talk a lot about food.",
+    "pais": "India",
+    "bandera_codigo": "in",
+    "encabezado": "This is how someone from India might reply",
+    "pie": "The bottle set sail from India."
+  },
+  "animo": "media",
+  "semilla": "2026-12-10:r2pnc5wtdj8s"
+}

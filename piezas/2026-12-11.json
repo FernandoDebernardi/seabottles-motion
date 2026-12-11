@@ -1,0 +1,13 @@
+{
+  "texto": "Ayer hice el primer ramo de flores para mi casa, con flores cosechadas en mi jardín, no puedo explicar lo feliz que fui",
+  "mar_clave": "amor",
+  "pais": "Chile",
+  "bandera": "🇨🇱",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "crema", "sello": "none", "tinta": "grafito", "cordel": "none", "etiqueta": "brote"},
+  "origen": "Lanzada desde Chile",
+  "clima": "nublado",
+  "momento": "dia",
+  "respuesta": {"texto": "Qué lindo que el ramo saliera de tu propio jardín. Aquí también hay flores en el patio y nunca se me ocurrió llevarlas a la mesa.", "pais": "Venezuela", "bandera_codigo": "ve"},
+  "animo": "media",
+  "semilla": "2026-12-11:8bhzbctbngk9"
+}

@@ -1,0 +1,13 @@
+{
+  "texto": "Quiero tener menos preocupaciones, viajar trabajando en lo que me gusta",
+  "mar_clave": "suenos",
+  "pais": "Argentina",
+  "bandera": "🇦🇷",
+  "deco": {"mata":true,"tapa":"corcho","paper":"crema","sello":"none","tinta":"grafito","cordel":"none","etiqueta":"none"},
+  "origen": "Lanzada desde Argentina",
+  "clima": "despejado",
+  "momento": "noche",
+  "animo": "media",
+  "respuesta": {"texto": "Te entiendo. Yo también me imagino trabajando con una mochila liviana, cada mes desde una ciudad distinta, sin tanto apuro.", "pais": "Chile", "bandera_codigo": "cl"},
+  "semilla": "2026-12-12:b3bjwkdq2r8m"
+}

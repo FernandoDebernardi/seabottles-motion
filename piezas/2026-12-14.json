@@ -1,0 +1,13 @@
+{
+  "texto": "Cuál es tu super héroe y villano favorito? Y porqué",
+  "mar_clave": "vida",
+  "pais": "Estados Unidos",
+  "bandera": "🇺🇸",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "crema", "sello": "pais", "tinta": "grafito", "cordel": "lazocrema", "etiqueta": "beagle"},
+  "origen": "Lanzada desde Estados Unidos",
+  "clima": "despejado",
+  "momento": "dia",
+  "respuesta": {"texto": "Desde chico, el que vuela: para ver mi barrio entero desde arriba. Villano no tengo, siempre terminaba defendiéndolos.", "pais": "Argentina", "bandera_codigo": "ar"},
+  "animo": "juguetona",
+  "semilla": "2026-12-14:3sbshxfsqjkq"
+}

@@ -1,0 +1,13 @@
+{
+  "texto": "A veces (siempre) me dan ganas de saber quién está detrás de cada botella lanzada al mar... ¿cómo será su sonrisa? ¿qué estará pensando ahora? ¿qué tiene planeado para mañana?",
+  "mar_clave": "pensamientos",
+  "pais": "México",
+  "bandera": "🇲🇽",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "marfil", "sello": "none", "tinta": "grafito", "cordel": "yute", "etiqueta": "mundo"},
+  "origen": "Lanzada desde México",
+  "clima": "despejado",
+  "momento": "dia",
+  "respuesta": {"texto": "Ahora mismo tengo un café en la mano y una sonrisa de recién despierto. Mañana pienso plantar albahaca en el balcón.", "pais": "Estados Unidos", "bandera_codigo": "us"},
+  "animo": "media",
+  "semilla": "2026-12-15:829dmjv24dhz"
+}

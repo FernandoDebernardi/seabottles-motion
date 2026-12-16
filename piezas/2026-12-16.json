@@ -1,0 +1,13 @@
+{
+  "texto": "Alguien más no armó todavía su árbol de navidad? Yo estoy en proceso de armado jejeje",
+  "mar_clave": "actualidad",
+  "pais": "Argentina",
+  "bandera": "🇦🇷",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "crema", "sello": "none", "tinta": "grafito", "cordel": "none", "etiqueta": "mundo"},
+  "origen": "Lanzada desde Argentina",
+  "clima": "despejado",
+  "momento": "noche",
+  "respuesta": {"texto": "El mío sigue en su caja, arriba del ropero. Hoy lo bajo, aunque la mitad de las luces ya no prenda.", "pais": "México", "bandera_codigo": "mx"},
+  "animo": "juguetona",
+  "semilla": "2026-12-16:tzzc92mcdhg6"
+}

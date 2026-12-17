@@ -1,0 +1,23 @@
+{
+  "titulo": "A message in a bottle",
+  "etiqueta_desde": "sent from",
+  "texto": "Hii\nTired ! Exhausted\nBeing a teacher isn't easy at all or specially kindergarten teacher ughhhhhhhhhhh!",
+  "mar_clave": "vida",
+  "mar": "Sea of Life",
+  "pais": "India",
+  "bandera": "🇮🇳",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "cuadros", "sello": "coral", "tinta": "grafito", "cordel": "lazoazul", "etiqueta": "estrella"},
+  "origen": "Cast from India",
+  "frase_cierre": "What if you didn't know who you were writing to?",
+  "clima": "despejado",
+  "momento": "noche",
+  "respuesta": {
+    "texto": "I teach too, older kids, and by Friday I have no voice left. Tonight the tea is on me, from very far away.",
+    "pais": "Argentina",
+    "bandera_codigo": "ar",
+    "encabezado": "This is how someone from Argentina might reply",
+    "pie": "The bottle set sail from India."
+  },
+  "animo": "media",
+  "semilla": "2026-12-17:n5f5wmbrrdp6"
+}

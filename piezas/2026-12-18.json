@@ -1,0 +1,13 @@
+{
+  "texto": "Hoy muchos estamos viendo la misma luna. Qué maravilla",
+  "mar_clave": "vida",
+  "pais": "Estados Unidos",
+  "bandera": "🇺🇸",
+  "deco": {"mata":true,"tapa":"corcho","paper":"crema","sello":"pais","tinta":"grafito","cordel":"oro","etiqueta":"beagle"},
+  "origen": "Lanzada desde Estados Unidos",
+  "clima": "despejado",
+  "momento": "dia",
+  "respuesta": {"texto": "Aquí en México también la vi anoche desde la azotea, enorme y quieta. Me gustó pensar que alguien allá la miraba igual.", "pais": "México", "bandera_codigo": "mx"},
+  "animo": "media",
+  "semilla": "2026-12-18:tkn9s6tw79mz"
+}

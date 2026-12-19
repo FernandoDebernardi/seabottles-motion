@@ -1,0 +1,13 @@
+{
+  "texto": "Van partiendo los días camino al fin de un año sientes que pasó muy rápido este 2026?te leo caminante de este mar virtual..",
+  "mar_clave": "suenos",
+  "pais": "Chile",
+  "bandera": "🇨🇱",
+  "deco": {"mata":true,"tapa":"corcho","paper":"crema","sello":"none","tinta":"grafito","cordel":"none","etiqueta":"brote"},
+  "origen": "Lanzada desde Chile",
+  "clima": "despejado",
+  "momento": "atardecer",
+  "respuesta": {"texto": "A mí se me fue volando. Parece que fue ayer cuando guardé los adornos del año pasado en la misma caja.", "pais": "Perú", "bandera_codigo": "pe"},
+  "animo": "media",
+  "semilla": "2026-12-19:6fx2ctjckrkc"
+}

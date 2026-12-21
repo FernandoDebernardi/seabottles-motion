@@ -1,0 +1,13 @@
+{
+  "texto": "Amo los abrazos, te gusta que te abracen?",
+  "mar_clave": "amor",
+  "pais": "Argentina",
+  "bandera": "🇦🇷",
+  "deco": {"mata":true,"tapa":"corcho","paper":"crema","sello":"none","tinta":"grafito","cordel":"none","etiqueta":"brote"},
+  "origen": "Lanzada desde Argentina",
+  "clima": "despejado",
+  "momento": "atardecer",
+  "respuesta": {"texto": "Me gustan los largos, de los que se dan en la puerta cuando ya te ibas. Te mando uno desde aquí.", "pais": "México", "bandera_codigo": "mx"},
+  "animo": "calma",
+  "semilla": "2026-12-21:4hb57vxc7wkx"
+}

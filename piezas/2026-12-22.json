@@ -1,0 +1,13 @@
+{
+  "texto": "¿Acerca de qué te gustaría que te escribiera un poema?",
+  "mar_clave": "amor",
+  "pais": "Colombia",
+  "bandera": "🇨🇴",
+  "deco": {"mata":true,"tapa":"corcho","paper":"crema","sello":"none","tinta":"grafito","cordel":"none","etiqueta":"none"},
+  "origen": "Lanzada desde Colombia",
+  "clima": "lluvia",
+  "momento": "atardecer",
+  "respuesta": {"texto": "Sobre el olor a pan de la panadería de mi barrio a las siete de la mañana. Nadie le escribe a eso.", "pais": "Chile", "bandera_codigo": "cl"},
+  "animo": "media",
+  "semilla": "2026-12-22:4smhqzwqs4xn"
+}

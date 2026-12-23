@@ -1,0 +1,25 @@
+{
+  "texto": "Una amabilidad de un desconocido en día de lluvia compartiendo paraguas...un gesto amable que no se olvida has tenido alguno tu o lo has recibido de alguien?te leo",
+  "mar_clave": "recuerdos",
+  "pais": "Chile",
+  "bandera": "🇨🇱",
+  "deco": {
+    "mata": true,
+    "tapa": "corcho",
+    "paper": "crema",
+    "sello": "none",
+    "tinta": "grafito",
+    "cordel": "none",
+    "etiqueta": "brote"
+  },
+  "origen": "Lanzada desde Chile",
+  "clima": "nublado",
+  "momento": "atardecer",
+  "respuesta": {
+    "texto": "Una señora en la parada del autobús me cubrió con su paraguas sin decir nada. Todavía me acuerdo de su perfume.",
+    "pais": "Argentina",
+    "bandera_codigo": "ar"
+  },
+  "animo": "media",
+  "semilla": "2026-12-23:4dbkf4rndvb2"
+}

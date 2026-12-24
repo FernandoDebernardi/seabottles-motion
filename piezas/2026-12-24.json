@@ -1,0 +1,25 @@
+{
+  "texto": "Cuál es la anécdota más boba que tienes? Vale tardar en buscarla. Últimamente en nuestra cabeza no permitimos recordar lo que nos da risa",
+  "mar_clave": "recuerdos",
+  "pais": "Argentina",
+  "bandera": "🇦🇷",
+  "deco": {
+    "mata": true,
+    "tapa": "corcho",
+    "paper": "arena",
+    "sello": "none",
+    "tinta": "sepia",
+    "cordel": "yute",
+    "etiqueta": "ola"
+  },
+  "origen": "Lanzada desde Argentina",
+  "clima": "despejado",
+  "momento": "atardecer",
+  "respuesta": {
+    "texto": "Una vez me quedé dormido en el cine y desperté aplaudiendo con todos, sin saber por qué. Todavía me río.",
+    "pais": "Chile",
+    "bandera_codigo": "cl"
+  },
+  "animo": "media",
+  "semilla": "2026-12-24:svshrhpx3q6p"
+}

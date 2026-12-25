@@ -1,0 +1,13 @@
+{
+  "texto": "que estrés con la universidad\na nada de salir de vacaciones y comienzan a dejar los millones de trabajos finales, ni siquiera he podido dormir bien las últimas dos semanas, pero feliz navidad y así",
+  "mar_clave": "actualidad",
+  "pais": "México",
+  "bandera": "🇲🇽",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "crema", "sello": "none", "tinta": "grafito", "cordel": "nudo", "etiqueta": "none"},
+  "origen": "Lanzada desde México",
+  "clima": "despejado",
+  "momento": "dia",
+  "respuesta": {"texto": "Yo también cerré el semestre a puro café. Ojalá el 26 te despiertes sin alarma y sin ningún trabajo pendiente.", "pais": "España", "bandera_codigo": "es"},
+  "animo": "media",
+  "semilla": "2026-12-25:vf8vc8w58bmg"
+}

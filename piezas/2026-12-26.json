@@ -1,0 +1,13 @@
+{
+  "texto": "Hola extraño/a, cuéntame que te hizo feliz este año.",
+  "mar_clave": "vida",
+  "pais": "Chile",
+  "bandera": "🇨🇱",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "arena", "sello": "pais", "tinta": "sepia", "cordel": "none", "etiqueta": "secreto"},
+  "origen": "Lanzada desde Chile",
+  "clima": "despejado",
+  "momento": "noche",
+  "respuesta": {"texto": "Este año aprendí a hacer pan y la primera hogaza salió dura como una piedra. Igual me la comí feliz.", "pais": "Guatemala", "bandera_codigo": "gt"},
+  "animo": "media",
+  "semilla": "2026-12-26:9zvrnfzhbxpr"
+}

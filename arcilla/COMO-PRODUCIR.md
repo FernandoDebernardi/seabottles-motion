@@ -12,6 +12,8 @@ git clone --depth 1 https://github.com/cth9191/animate ~/animate          # moto
 mkdir -p ~/.fonts && cp ~/seabottles-motion/arcilla/base/herramientas/*.ttf ~/.fonts && fc-cache -f
 pip install --break-system-packages numpy scipy pillow opencv-python-headless fonttools
 export NODE_PATH=$(npm root -g)      # Playwright global; Chromium ya instalado en el entorno
+# taller de arcilla (piezas en 3D); necesita Python 3.13
+python3.13 -m venv ~/taller-venv && ~/taller-venv/bin/pip install -q bpy==5.3.1 numpy pillow scipy opencv-python-headless
 ```
 
 Herramientas del motor: `~/animate/plugins/animate/skills/animate/tools/{build,still,export,review}.mjs`.
@@ -27,16 +29,15 @@ sin repetir los ya hechos, funciones reales de la app según las preguntas frecu
 ## 3. Producir cada video (uno por guion)
 
 1. Copiar `arcilla/base/` a `arcilla/videos/<AAAA-MM-DD>-<nn>/` (la fecha es el día de publicación).
-2. **Piezas a medida en Recraft** (conector Recraft, estilo de arcilla `051e1b1c-8101-47d9-9aea-ea8727857c54`,
-   `n: 1` por imagen para que la vista previa venga en 1024 px). Generar lo que ese guion necesita: personajes,
-   escenarios, objetos. **Lo único que se reutiliza siempre es la botella** (`botella*.png`, `corcho.png`, `rollo.png`).
-   - En los prompts no nombrar cosas que Recraft pueda escribir como texto (evitar «letter», «label»); pedir
-     «white background, no text».
-   - Este estilo tiende a la perspectiva de tres cuartos: para fondos de frente, pedir capas planas («flat layers seen
-     straight from the front») o armar el fondo con las capas de mar/playa existentes.
-   - Las vistas previas se guardan solas en `/tmp/claude-tool-results/.../mcp-Recraft-blob-*.webp` (la descarga del
-     original está bloqueada). Recortar el fondo con `herramientas/recorte.py` (fondo = blanco puro conectado al
-     borde; quitar bases de arcilla por color) y **mirar cada recorte** sobre un fondo de color antes de usarlo.
+2. **Piezas a medida en el taller de arcilla** (`arcilla/taller/`, 3D con código; reemplaza a Recraft desde el 27/12/2026 por
+   pedido de Fer). Leer `arcilla/taller/LEEME.md` entero: cómo instalarlo, qué hay hecho y cómo inventar piezas.
+   - Modelar lo que ese guion necesita: personajes, escenarios, objetos. **No usar el conector de Recraft ni mirar sus
+     créditos**, y no reemplazarlo por otro generador de imágenes pago.
+   - **Lo único que se reutiliza siempre es la botella** (la del taller, la misma en todo el video).
+   - Por cada personaje, 2 a 4 poses o expresiones para que se mueva.
+   - Primero una prueba chica (`ESCALA=.4 MUESTRAS=12`), **mirar cada pieza** sobre un fondo de color, corregir, y recién
+     después la final con `SALIDA=~/seabottles-motion/arcilla/videos/<AAAA-MM-DD>-<nn>/assets`. Ya salen recortadas: no hace falta `recorte.py`.
+   - Las piezas de Recraft que ya están en el repo son de Fer y se pueden seguir usando como fondo, sin mezclar las dos botellas.
 3. Escribir las escenas en `src/` (canvas; ver `src/scenes.js` como modelo: `sprite()`, `clayCard()`, `duskRows()`,
    `birds()`, `clayFish()`, `splashClay()`, `writeOn()`). Ajustar `src/head.html`: `DURATION`, `SHOT_LIST`, `cues`.
 4. Música: `herramientas/componer_corto.py` adaptado (nueva melodía cada vez, skill «musica-gancho-corto», 120 BPM,

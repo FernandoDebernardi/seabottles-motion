@@ -1,7 +1,7 @@
 # Seabottles — 20 guiones de motion para gente que no conoce la red
 
 Copia en el repo de `claude/GUIONES-MOTION-20.md` (proyecto «Información Seabottles»), creada el 19/11/2026.
-Videos cortos (15–20 s), verticales 9:16, estética de arcilla (piezas de Recraft animadas en código), música original sin cortes, sin voz.
+Videos cortos (15–20 s), verticales 9:16, estética de arcilla (piezas en 3D del taller `arcilla/taller/`, animadas en código; hasta el 31/12/2026, de Recraft), música original sin cortes, sin voz.
 
 | # | Gancho (cuadro 0) | Qué pasa | Qué aprende quien no conoce la red | Pantalla real de la app |
 |---|---|---|---|---|

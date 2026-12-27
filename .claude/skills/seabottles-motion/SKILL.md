@@ -6,9 +6,9 @@ description: Crear o modificar animaciones de motion graphics de Seabottles para
 # Seabottles Motion — cómo trabajar en este proyecto
 
 Este proyecto es una fábrica de animaciones cortas para difundir Seabottles. Todo se hace con Remotion
-(React → MP4). Los assets ilustrados se generan en Recraft con el estilo de Seabottles y se guardan
-como PNG en `public/capas/`. **No se anima en Recraft** (consume créditos); Recraft solo produce capas
-estáticas.
+(React → MP4). Los assets ilustrados se modelan en 3D con código en el taller de arcilla (`arcilla/taller/`) y
+se guardan como PNG en `public/capas/` o `public/elementos/`. **Ya no se usa Recraft** (Fer da de baja la cuenta,
+27/12/2026); las piezas de Recraft que ya están en el repo se siguen usando.
 
 ## Reglas de la casa (no negociables)
 
@@ -24,14 +24,13 @@ estáticas.
   un color nuevo, agregarlo ahí con nombre, no inline.
 - Zonas seguras: texto importante entre el 12 % y el 78 % de la altura en 9:16 (abajo van los botones
   de Reels/TikTok, a la derecha la columna de íconos). Nada de texto pegado a los bordes.
-- Todo elemento visual nuevo (objeto, personaje, escenario) se genera en Recraft con el estilo
-  `c900ae71-8adc-4ef2-8b8c-e4608c140ead` (modelo `recraftv3`), **no se dibuja como SVG**. Los fondos,
+- Todo elemento visual nuevo (objeto, personaje, escenario) se modela en 3D en el taller de arcilla
+  (leer `arcilla/taller/LEEME.md`), **no se dibuja como SVG** ni se genera en Recraft. Los fondos,
   gradientes, sol, nubes, estrellas y tipografía sí van en código.
 - **Cada elemento tiene que tener sentido en la escena** (regla de Fer, 23/10/2026): lo que vuela va
   por el cielo, lo que nada sale del agua, lo que flota va sobre las olas. Nada de íconos de la app,
-  sellos sueltos ni emblemas flotando en el aire. Los objetos que van en el agua se generan SIN base
-  (el mar ya es la base; si Recraft agrega una loseta celeste, se recorta por color con PIL, como en
-  `pez.png` y `barquito.png`). Solo el faro lleva isla, y la isla es color arena/roca, no celeste.
+  sellos sueltos ni emblemas flotando en el aire. Los objetos que van en el agua se hacen SIN base
+  (el mar ya es la base). Solo el faro lleva isla, y la isla es color arena/roca, no celeste.
 - **La botella es la de la app** (`public/capas/botella-app.png`, el `deco-preview-s` en alta) y se
   viste con la decoración real que eligió la persona (campo `deco` de la base: etiqueta, cordel,
   sello; `sello: "pais"` muestra la bandera). Las piezas están en `public/deco/` y se colocan en las
@@ -89,7 +88,7 @@ src/
   BotellaDelDia.tsx  línea de tiempo: junta las escenas (T = tiempos en segundos)
   Root.tsx           composiciones registradas (9:16 y 1:1)
 public/
-  capas/             PNG con transparencia generados en Recraft (botella.png, olas.png)
+  capas/             PNG con transparencia (botella.png y olas.png son de Recraft; los nuevos, del taller)
   fuentes/           woff2 de Bricolage Grotesque y Hanken Grotesk
 piezas/              un JSON por animación con sus props (texto, mar, momento…)
 out/                 renders (ignorado por git)
@@ -149,18 +148,13 @@ preguntas, y volver a contestarlas al revisar un fotograma de prueba:
 
 1. Definir en una frase qué cuenta la pieza y cuál es el único movimiento que lleva el significado.
 2. Reutilizar `Mar` como fondo salvo que la pieza pida otro escenario.
-3. Si hace falta un objeto nuevo (muelle, letras, mapa, luna llena), generarlo en Recraft:
-   `generate_image` con `input_style_id = c900ae71-…`, prompt en inglés describiendo
-   «matte clay 3D render», colores de la paleta (`#4EA7BA`, `#f4ecd6`, `#9fbc3e`, `#eda50c`),
-   «isolated on a pure white background», y después `remove_background`. Guardar el PNG en
-   `public/capas/` con nombre en español.
-   **Nunca quitar el fondo por color con PIL** (regla de Fer, 23/10/2026): al barquito se le
-   fue el interior del casco y al pez la pupila, y se veía el agua a través del objeto. Si el
-   estilo trae una base o loseta, se pide de nuevo con todos los negativos («no tile, no base,
-   no platform, no shadow on the ground, no water, no scenery») hasta que salga suelto, y el
-   fondo lo quita `remove_background`, que entiende el objeto. Y antes de usarlo, mirarlo
-   sobre magenta (`Image.new('RGBA', im.size, (255,0,255,255)).alpha_composite(im)`): si se
-   ve magenta dentro del objeto, le falta una parte y no sirve.
+3. Si hace falta un objeto nuevo (muelle, letras, mapa, luna llena), modelarlo en el taller:
+   ver `arcilla/taller/LEEME.md`, con los colores de la paleta (`#4EA7BA`, `#f4ecd6`, `#9fbc3e`,
+   `#eda50c`). Guardar el PNG en `public/capas/` o `public/elementos/` con nombre en español. Sale con
+   fondo transparente, así que no hay que quitarle nada. **Nunca quitar un fondo por color con PIL**
+   (regla de Fer, 23/10/2026). Antes de usarlo, mirarlo sobre magenta
+   (`Image.new('RGBA', im.size, (255,0,255,255)).alpha_composite(im)`): si se ve magenta dentro del
+   objeto, le falta una parte y no sirve (salvo el vidrio de la botella, que es transparente).
 4. Crear `src/escenas/<Nombre>.tsx` y una composición nueva en `Root.tsx` con su esquema en
    `esquema.ts`. Mantener la estructura: entrada calma → contenido → cierre `seabottles.org`.
 5. Renderizar un still de prueba (`npx remotion still <Id> out/prueba.png --frame=<n>`) antes del

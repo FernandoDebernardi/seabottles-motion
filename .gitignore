@@ -3,3 +3,4 @@ out
 .DS_Store
 public/audio/generada-*.wav
 public/audio/*.wav
+__pycache__/

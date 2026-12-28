@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Seabottles — La botella del día en arcilla</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #1b1714; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { height: min(100vh, calc(100vw * 16 / 9)); width: auto; aspect-ratio: 9 / 16; display: block; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+"use strict";
+// La botella del día en arcilla: piezas del taller 3D (arcilla/taller) animadas en código.
+const FPS = 24, W = 1080, H = 1920, BPM = 120, BEAT = 0.5;
+const DURATION = 20.0, NFRAMES = 480, LOOP_T = 20;
+const SHORT = true;
+const SAFE = { top: 240, bottom: 420, right: 140 };
+const HAND = '"Fredoka Light", "Comic Neue", sans-serif';
+const CX = 500;
+const SHOT_LIST = [[0, "hook"], [3.0, "find"], [5.5, "read"], [10.0, "reply"], [17.0, "close"]];
+const SCENE = {hook: () => s_hook(), find: () => s_find(), read: () => s_read(), reply: () => s_reply(), close: () => s_close()};
+const ERA_LIST = SHOT_LIST.map(([t0, sc], i) => [t0, i + 1 < SHOT_LIST.length ? SHOT_LIST[i + 1][0] : DURATION, SCENE[sc]]);
+const TIMELINE = {
+  width: W, height: H, fps: FPS, bpm: BPM, duration: DURATION, frames: NFRAMES, loop: LOOP_T, safe: SAFE, format: 'beat-cut',
+  shots: SHOT_LIST.map(([t0, sc], i) => ({ id: i + 1, key: sc, era: i, t0, t1: ERA_LIST[i][1], title: sc })),
+  cuts: [3.0, 5.5, 10.0, 17.0], morphs: [],
+  cues: {"walk": 0, "star": 1.4, "lift": 3.1, "w1": 5.8, "w2": 7.0, "w3": 8.0, "smile": 8.8, "r1": 10.4, "wave": 15.0, "cta": 17.1, "url": 17.5},
+  acts: [{"name": "hook", "role": "build", "t0": 0, "t1": 3.0}, {"name": "find", "role": "journey", "t0": 3.0, "t1": 5.5}, {"name": "read", "role": "journey", "t0": 5.5, "t1": 10.0}, {"name": "reply", "role": "journey", "t0": 10.0, "t1": 17.0}, {"name": "close", "role": "goodbye", "t0": 17.0, "t1": 20}], board: [], narration: [],
+};
+window.TIMELINE = TIMELINE;

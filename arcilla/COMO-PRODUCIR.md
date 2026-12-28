@@ -11,7 +11,9 @@ git clone --depth 1 https://github.com/FernandoDebernardi/seabottles-motion ~/se
 git clone --depth 1 https://github.com/cth9191/animate ~/animate          # motor de render (MIT)
 mkdir -p ~/.fonts && cp ~/seabottles-motion/arcilla/base/herramientas/*.ttf ~/.fonts && fc-cache -f
 pip install --break-system-packages numpy scipy pillow opencv-python-headless fonttools
-export NODE_PATH=$(npm root -g)      # Playwright global; Chromium ya instalado en el entorno
+export NODE_PATH=$(npm root -g)      # Playwright global
+node -e "require('playwright').chromium.launch().then(b=>b.close()).then(()=>console.log('Chromium anda'))"
+# si esa línea falla: plan B en arcilla/base/herramientas/sin-navegador/LEEME.md (no frenar el trabajo por eso)
 # taller de arcilla: SOLO si al guion le falta una pieza en el catálogo; necesita Python 3.13
 python3.13 -m venv ~/taller-venv && ~/taller-venv/bin/pip install -q bpy==5.3.1 numpy pillow scipy opencv-python-headless
 ```
@@ -28,7 +30,9 @@ sin repetir los ya hechos, funciones reales de la app según las preguntas frecu
 
 ## 3. Producir cada video (uno por guion)
 
-1. Copiar `arcilla/base/` a `arcilla/videos/<AAAA-MM-DD>-<nn>/` (la fecha es el día de publicación).
+1. Copiar la base (la fecha es el día de publicación) y quitar lo que es solo ejemplo, para no subirlo repetido:
+   `V=~/seabottles-motion/arcilla/videos/<AAAA-MM-DD>-<nn>; cp -r ~/seabottles-motion/arcilla/base $V && rm -rf $V/*.mp4 $V/ejemplo-catalogo`.
+   Todos los comandos de abajo se corren desde `$V`.
 2. **Piezas: primero reutilizar, después modelar** (decisión de Fer del 28/12/2026). No usar el conector de Recraft ni mirar sus
    créditos, y no reemplazarlo por otro generador de imágenes pago.
    - **a) Catálogo.** Leer `arcilla/reutilizables/LEEME.md` entero, mirar las hojas `vista-*.jpg` y buscar con `piezas.py` quién y qué
@@ -41,28 +45,33 @@ sin repetir los ya hechos, funciones reales de la app según las preguntas frecu
    - **Una sola botella en todo el video:** la del catálogo si la gente es del catálogo, la del taller si la gente es del taller.
    - Personaje del catálogo: una pose, movida con respiración, inclinación, encuadres distintos y cosas que pasan alrededor.
      Personaje del taller: 2 a 4 poses o expresiones.
-3. Escribir las escenas en `src/` (canvas; ver `src/scenes.js` como modelo: `sprite()`, `clayCard()`, `duskRows()`,
-   `birds()`, `clayFish()`, `splashClay()`, `writeOn()`). Ajustar `src/head.html`: `DURATION`, `SHOT_LIST`, `cues`.
+3. Escribir las escenas en un `src/video.js` nuevo y sumarlo a `piece.json` → `build`, después de `src/apoyo.js`.
+   - Modelo completo y reciente: `arcilla/base/ejemplo-catalogo/` (código y hoja de contacto de un video de 18 s).
+   - Ayudas ya hechas: `src/scenes.js` (`sprite`, `clayCard`, `birds`, `clayFish`, `splashClay`, `writeOn`, `stars`), `src/comun-semana.js`
+     (`floatBottle`, `closeCards`, `stamp`, `clayWaves`) y `src/apoyo.js` (`stand`, `tinted`, `glow`, `sea`, `sand`, `sun3d`, `cloud3d`,
+     `openedBottle`, `manoEscribe`). No volver a declarar esos nombres.
+   - **Personas, animales y objetos apoyados: siempre con `stand()`**, que gira y respira desde los pies y pone sombra en cada pie.
+   - Cambiar para cada video: `src/head.html` (`DURATION`, `NFRAMES`, `LOOP_T`, `SHOT_LIST`, `SCENE`, `cuts`, `cues`, `acts`), `ERA_BG` en
+     `src/bridges.js` (un color por escena), los efectos de `src/score.js` (usan las `cues`) y título, duración y cuadros en `piece.json`.
 4. Música: `herramientas/componer_corto.py` adaptado (nueva melodía cada vez, skill «musica-gancho-corto», 120 BPM,
-   estribillo desde el segundo 0, **sin silencios que suenen a corte**). Copiar a `audio/track.wav`.
+   estribillo desde el segundo 0, **sin silencios que suenen a corte**). Copiar a `audio/track.wav`. Qué se toca: `NBARS` (compases de
+   2 s), `PROG` y `ROOT` (acordes), `MEL` (melodía) con su `THIRD_BELOW`, y los compases `NIGHT`, `FULL` y `PAYOFF`. Palmas suaves.
 5. Cuadros clave: `node <tools>/build.mjs . && node <tools>/still.mjs . t1,t2,… look.png --scale 0.4` y **mirarlos**.
-6. Render: `node <tools>/export.mjs . --workers 6 --share`. Mezcla final:
-   `ffmpeg -i audio/track.wav -i renders/stem-sfx.wav -filter_complex "[1:a]volume=-13dB[s];[0:a][s]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[o]" -map "[o]" -ar 48000 mix.wav`
-   y `ffmpeg -i renders/share.mp4 -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest /tmp/mux.mp4`.
-   **Obligatorio (pedido de Fer del 19/11/2026: el video «empezaba y se frenaba solo»)**: el MP4 final se re-codifica con
-   inicio rápido y un cuadro clave por segundo, para que no se trabe al reproducirse desde un enlace:
-   `ffmpeg -i /tmp/mux.mp4 -c:v libx264 -preset veryfast -crf 18 -g 24 -keyint_min 24 -sc_threshold 0 -pix_fmt yuv420p -c:a copy -movflags +faststart videos/arcilla-<fecha>-<nn>.mp4`.
-   Comprobar que el átomo `moov` está al principio del archivo (antes de `mdat`) y que hay un cuadro clave por segundo.
-7. Revisión obligatoria: `node <tools>/review.mjs .` (cortes, texto fuera de la zona de la interfaz, tramos quietos) +
-   medir el audio cada 100 ms (ninguna caída de más de 10 dB bajo la mediana) + hoja de contacto.
+6. Render: `node <tools>/export.mjs . --workers 4 --share` (con 4 procesadores tarda 2 o 3 minutos).
+7. Terminar y revisar, todo junto: `bash herramientas/terminar.sh <AAAA-MM-DD>-<nn>`. Hace la mezcla, el MP4 con inicio rápido y un cuadro
+   clave por segundo (**obligatorio**, pedido de Fer del 19/11/2026: el video «empezaba y se frenaba solo»), lo deja en
+   `videos/arcilla-<fecha>-<nn>.mp4` de la raíz del repo, corre `review.mjs` (cortes, texto fuera de zona, tramos quietos), mide el audio
+   cada 100 ms, comprueba `moov` y cuadros clave y arma `hoja-de-contacto.jpg`. **Mirar la hoja**: los números no ven un pie en el aire.
+8. Antes del commit, borrar lo que no hace falta subir: `rm -rf frames renders tmp mix.wav index.html review`.
 
 ## 4. Pautas fijas (no se negocian)
 
 - Quien mira **no conoce Seabottles**: gancho humano, una sola idea, qué es en una línea, sin jerga interna sin explicar.
 - **Gancho con movimiento y sorpresa en el cuadro 0**, con el texto completo. Pensar si sirve para TikTok.
-- Versión corta: 15–20 s, 9:16. Textos en la mitad de arriba (y 250–1000), dentro de x 60–940.
+- Versión corta: 15–20 s, 9:16. Textos en la mitad de arriba (y 250–1000), dentro de x 60–940; con una persona
+  de cuerpo entero, entre y 250 y 520, para no taparle la cara.
 - Misma botella en todo el video; todo de frente, sin vistas isométricas.
-- Nada flota sin sentido: árboles, faros, casas y personas apoyados en el suelo (el tronco entra en la arena o la tierra).
+- Nada flota sin sentido (la única excepción es la botella que da la vuelta al planeta): árboles, faros, casas y personas apoyados en el suelo (el tronco entra en la arena o la tierra).
 - Colores naturales: un árbol tiene tronco marrón y copa verde (en otoño naranja o amarilla, en invierno con nieve); nada de
   copas celestes, violetas o rosas. Lo mismo para cualquier objeto real (agua, arena, piel, madera).
 - Objetos en su lugar lógico (nada de barcos en nubes); pájaros en el cielo, peces que saltan con la cabeza adelante;

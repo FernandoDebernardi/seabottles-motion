@@ -81,6 +81,17 @@ def traer(a):
         p['usos'] = sorted(set(p['usos']) | {dia.isoformat()})
         print(f"{p['nombre']}.png  {p['ancho']}x{p['alto']}" + (f"  OJO: {p['cuidados']}" if p['cuidados'] else ''))
     escribir(cat)
+    pies(a.video, cat)
+
+
+def pies(video, cat):
+    """src/pies.js: dónde apoya cada pie de la gente que está en assets/, para que stand() le ponga su sombra"""
+    ya = {os.path.basename(f)[:-4] for f in glob.glob(os.path.join(video, 'assets', '*.png'))}
+    d = {p['nombre'] + '.png': p['pies'] for p in cat if p.get('pies') and p['nombre'] in ya}
+    os.makedirs(os.path.join(video, 'src'), exist_ok=True)
+    with open(os.path.join(video, 'src', 'pies.js'), 'w', encoding='utf8') as g:
+        g.write('// lo escribe solo «piezas.py traer»: [corrimiento x, altura, ancho] de cada pie, en partes del tamaño de la pieza\n')
+        g.write('const PIES = ' + json.dumps(d, ensure_ascii=False) + ';\n')
 
 
 def devolver(a):
@@ -93,6 +104,7 @@ def devolver(a):
                 os.remove(f)
             print('devuelta:', p['nombre'])
     escribir(cat)
+    pies(a.video, cat)
 
 
 def hojas(_):

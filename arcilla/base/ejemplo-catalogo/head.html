@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Seabottles — Alguien está leyendo una carta sin nombre</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #1b1714; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { height: min(100vh, calc(100vw * 16 / 9)); width: auto; aspect-ratio: 9 / 16; display: block; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+"use strict";
+// Piezas del catálogo reutilizable + casa con luz, sol y nubes del taller 3D, animadas en código.
+const FPS = 24, W = 1080, H = 1920, BPM = 120, BEAT = 0.5;
+const DURATION = 18.0, NFRAMES = 432, LOOP_T = 18;
+const SHORT = true;
+const SAFE = { top: 240, bottom: 420, right: 140 };
+const HAND = '"Fredoka Light", "Comic Neue", sans-serif';
+const CX = 500;
+const SHOT_LIST = [[0, 'manana'], [3, 'tarde'], [5.5, 'noche'], [8, 'escribe'], [10.5, 'mar'], [12.5, 'mundo'], [14.5, 'cierre']];
+const SCENE = { manana: () => sManana(), tarde: () => sTarde(), noche: () => sNoche(), escribe: () => sEscribe(), mar: () => sMar(), mundo: () => sMundo(), cierre: () => sCierre() };
+const ERA_LIST = SHOT_LIST.map(([t0, sc], i) => [t0, i + 1 < SHOT_LIST.length ? SHOT_LIST[i + 1][0] : DURATION, SCENE[sc]]);
+const TIMELINE = {
+  width: W, height: H, fps: FPS, bpm: BPM, duration: DURATION, frames: NFRAMES, loop: LOOP_T, safe: SAFE, format: 'beat-cut',
+  shots: SHOT_LIST.map(([t0, sc], i) => ({ id: i + 1, key: sc, era: i, t0, t1: ERA_LIST[i][1], title: sc })),
+  cuts: SHOT_LIST.slice(1).map(([t0]) => t0), morphs: [],
+  cues: { land: 0.5, fold: 0.9, fish1: 3.4, write1: 8.05, write2: 8.8, roll: 9.5, flyIn: 9.65, inside: 10.12, splash: 10.75, travel: 12.6, arrive: 14.0, cta: 14.4, url: 15.0, fish2: 16.0 },
+  acts: [{ name: 'tres orillas', role: 'build', t0: 0, t1: 8 }, { name: 'como es', role: 'journey', t0: 8, t1: 12.5 }, { name: 'otro pais', role: 'peak', t0: 12.5, t1: 14.5 }, { name: 'cierre', role: 'goodbye', t0: 14.5, t1: 18 }], board: [], narration: [],
+};
+window.TIMELINE = TIMELINE;

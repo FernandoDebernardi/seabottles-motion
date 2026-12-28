@@ -151,7 +151,8 @@ function herBeach() {
   }
 }
 const HB = { cx: 520, cy: 1360, bw: 700, rot: -0.08, corkRest: [880, 1660, 1.3] };
-function corkOnSand() { const ck = asset('corcho.png'), bt = asset('botella.png'); if (ck && bt) sprite('corcho.png', HB.corkRest[0], HB.corkRest[1], HB.bw * ck.naturalWidth / bt.naturalWidth, { rot: HB.corkRest[2] }); }
+// 467 es el ancho de la botella con la que se recortaron el corcho y el rollo: vale también si botella.png es la grande del catálogo
+function corkOnSand() { const ck = asset('corcho.png'), bt = asset('botella.png'); if (ck && bt) sprite('corcho.png', HB.corkRest[0], HB.corkRest[1], HB.bw * ck.naturalWidth / 467, { rot: HB.corkRest[2] }); }
 
 // ---- 2 · ESCRIBE: la nota se escribe en un papel, se enrolla y entra en la botella
 const MANO_TIP = [0.007, 0.733];
@@ -188,7 +189,7 @@ function sWrite() {
     const lip = bottleLocal(HB.cx, HB.cy, HB.bw, HB.rot, ...BOT.lip), end = bottleLocal(HB.cx, HB.cy, HB.bw, HB.rot, 0.443, 0.493);
     const mid = [lip[0] + 60, lip[1] - 260];
     const p = u < 0.6 ? [lerp(500, mid[0], u / 0.6), lerp(760, mid[1], u / 0.6)] : [lerp(mid[0], end[0], (u - 0.6) / 0.4), lerp(mid[1], end[1], (u - 0.6) / 0.4)];
-    const rl = asset('rollo.png'), bt = asset('botella.png'), rw = rl && bt ? HB.bw * rl.naturalWidth / bt.naturalWidth : 300;
+    const rl = asset('rollo.png'), bt = asset('botella.png'), rw = rl && bt ? HB.bw * rl.naturalWidth / 467 : 300;
     sprite('rollo.png', p[0], p[1], rw * lerp(0.75, 1, u), { rot: lerp(0.6, HB.rot, u) });
   }
   DEFER.push(() => clayCard([{ t: '1 · Escribe', hi: true }, { t: 'sin decir quién eres' }], CX, 330, 62, { rot: -0.015 }));
@@ -213,7 +214,7 @@ function sTreasure() {
   });
   // el corcho: de la arena, en un salto, hasta el cuello
   if (!closed) {
-    const ck = asset('corcho.png'), bt = asset('botella.png'), cw = ck && bt ? bw * ck.naturalWidth / bt.naturalWidth : 60;
+    const ck = asset('corcho.png'), bt = asset('botella.png'), cw = ck && bt ? bw * ck.naturalWidth / 467 : 60;
     const home = bottleLocal(cx, cy, bw, rot, ...BOT.cork), u = EZ.io(seg(TT, CU.corkHome, CU.corkHome + 0.5));
     const x = lerp(HB.corkRest[0], home[0], u), y = lerp(HB.corkRest[1], home[1], u) - 300 * Math.sin(u * Math.PI);
     sprite('corcho.png', x, y, cw, { rot: lerp(HB.corkRest[2], rot, u) + u * TAU });
@@ -249,7 +250,7 @@ function sFound() {
     ctx.fillStyle = '#e2c25f'; ctx.beginPath(); ctx.moveTo(-20, 1560); ctx.quadraticCurveTo(540, 1500, 1100, 1560); ctx.lineTo(1100, 1940); ctx.lineTo(-20, 1940); ctx.fill();   // él está en la arena, no en el agua
   }
   sprite('botella-vacia.png', 250, 1610 + Math.sin(TT * 1.5) * 3, 300, { rot: 0.2 });
-  { const ck = asset('corcho.png'), bt = asset('botella.png'); if (ck && bt) sprite('corcho.png', 420, 1700, 300 * ck.naturalWidth / bt.naturalWidth, { rot: 1.4 }); }
+  { const ck = asset('corcho.png'), bt = asset('botella.png'); if (ck && bt) sprite('corcho.png', 420, 1700, 300 * ck.naturalWidth / 467, { rot: 1.4 }); }
   const pop = springMove(E0, 0, 1, SPRING.playful), breathe = 1 + 0.012 * Math.sin(TT * 3);
   birds(E0 + 0.2, 720);
   sprite('abuelo.png', 690, 1420 + (1 - pop) * 300, 520, { sy: breathe });

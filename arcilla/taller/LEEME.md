@@ -26,6 +26,8 @@ ESCALA=.4 MUESTRAS=12 SALIDA=/tmp/prueba ~/taller-venv/bin/python hacer.py nina_
 SALIDA=../videos/<fecha>-<nn>/assets ~/taller-venv/bin/python hacer.py nina_farol      # pieza final, 1 a 2 minutos
 ```
 
+`ESCALA` mayor que 1 agranda (el sol y las nubes de `piezas/` son chicos: para un sol enorme, `ESCALA=2.6`).
+Una casa con luz en las ventanas: ver `arcilla/base/ejemplo-catalogo/piezas.py`.
 Con varias piezas, correr 4 a la vez con `HILOS=1`. Probar siempre chico primero, mirar, corregir y recién después la final.
 
 ## Inventar piezas para cada guion

@@ -36,7 +36,8 @@ Hay 136 piezas con fondo transparente: 43 personajes, 3 manos que escriben, 19 a
 ## La botella: una sola en todo el video
 
 - Con gente del catálogo (o sin gente): `botella`, de esta carpeta. Es el mismo dibujo de siempre, al doble de tamaño; `traer` la deja con el
-  nombre `botella.png`, así que reemplaza a la chica sin tocar el código. Va con `botella-abierta`, `botella-vacia`, `corcho` y `rollo` de `arcilla/base/assets/`
+  nombre `botella.png` y reemplaza a la chica. En código propio, el corcho y el rollo se calculan sobre 467 px de ancho de botella, no sobre
+  `botella.naturalWidth`. Va con `botella-abierta`, `botella-vacia`, `corcho` y `rollo` de `arcilla/base/assets/`
   (no traer el `corcho` del catálogo si se usa la secuencia de abrir: es otro).
 - Con gente del taller: la botella del taller, en todas las escenas.
 - `botella-celeste-parada`, `dos-botellas-celestes` y las dos `botella-con-mono...` no son la botella de la serie: solo para guiones que hablen
@@ -45,17 +46,22 @@ Hay 136 piezas con fondo transparente: 43 personajes, 3 manos que escriben, 19 a
 ## Que una pose fija no se vea muerta
 
 Cada pieza trae una sola pose. Moverla siempre, con cosas chicas:
-- entrar con rebote desde el suelo (`personPop`), respirar (1 % de alto), inclinarse 1 o 2 grados desde los pies al compás;
+- `stand(nombre, x, yPies, ancho, { sy: breathe(), rot: 0.024 * wob(1.57) })` de `src/apoyo.js`: respira 1 % y se inclina 1 o 2 grados desde los
+  pies, sin despegarlos, y pone una sombra en cada pie (los toma de `src/pies.js`, que escribe `traer`). `sprite()` gira desde el centro: no usarlo para gente;
 - que pase algo alrededor: el papel llega, la botella flota, la luz de la fogata late, pájaros atrás, el texto entra;
-- cambiar de encuadre: entera en una escena, de la cintura para arriba y más grande en la siguiente;
+- cambiar de encuadre: entera en una escena, de la cintura para arriba en la siguiente (se puede agrandar hasta 1,3 veces);
 - cambiar de escena cada 2 a 4 segundos;
 - espejar (`flip`) para que mire hacia lo que importa. No espejar la mano que escribe.
 - Pares ya hechos: `fogata-apagada` / `fogata-encendida`, `pelicano` / `pelicano-alas-abiertas`, `arbol-de-verano` / `arbol-de-otono` / `arbol-de-invierno`.
 
 ## Cuidados
 
-- Leer el «OJO» que imprime `traer`. No agrandar una pieza por encima de su tamaño (1080 px es el ancho del video).
+- Leer el «OJO» que imprime `traer`. No agrandar una pieza más de 1,3 veces su tamaño (el video mide 1080x1920).
 - **Personas:** los pies siempre apoyados en arena, muelle o piso, con una sombra suave propia; nunca flotando ni cortadas por el borde del dibujo.
+- **De noche o al atardecer**, teñir personas y objetos con `tinted` o la opción `tint` de `stand`; si no, parecen pegados.
+- Peces: `clayFish` usa `pez.png`. Sobre un sol amarillo el mostaza no se ve: traer `pez-naranja` y copiarlo como `pez.png`.
+- `palmera`, `luna-con-tres-estrellas`, `faro-rojo-sobre-rocas`, `velero-rojo`, `castillo-de-arena`, `mundo-de-plastilina` y los tres animales de
+  estilo `plastilina` son más brillantes: con gente `suave`, atrás y chicos, o buscar el parecido `suave`.
 - Quien está sentado también se apoya: en la arena o en algo.
 - **En el agua:** botella, boya y barcos llevan una ola por delante que les tapa el borde de abajo.
 - La gente ya tiene piel y pelo de color real (algunos venían amarillos o celestes y se corrigieron), por eso no coincide exacto con videos viejos.
@@ -64,6 +70,6 @@ Cada pieza trae una sola pose. Moverla siempre, con cosas chicas:
 
 ## Sumar piezas
 
-Guardar la imagen recortada como `<tipo>/<nombre>.webp`, agregar su ficha a `catalogo.json` con los mismos campos y correr `python3 piezas.py hojas`.
+Guardar la imagen recortada como `<tipo>/<nombre>.webp`, agregar su ficha a `catalogo.json` con los mismos campos (`pies`: vacío si no está de pie) y correr `python3 piezas.py hojas`.
 Los originales enteros están en el Drive de Fer (carpeta Recraft) y no hacen falta para producir.
 Una pieza del taller que sirva para otros videos se suma en `arcilla/taller/`, no acá.

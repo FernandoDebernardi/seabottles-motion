@@ -838,7 +838,7 @@
   "colores": "piel, azul petroleo, amarillo, celeste",
   "ancho": 850,
   "alto": 865,
-  "cuidados": "Mano celeste tenida a piel real. El puno termina en corte recto: taparlo con el borde del cuadro",
+  "cuidados": "el puño termina en corte recto: usarla con manoEscribe() de base/src/apoyo.js, que le dibuja la manga hasta salir del cuadro",
   "usos": []
  },
  {
@@ -1069,10 +1069,22 @@
   "pose": "de pie, de tres cuartos, mira hacia abajo a la izquierda, se ven los pies",
   "colores": "verde agua, pantalon azul grisaceo, zapatos blancos, piel oscura, pelo gris",
   "ancho": 377,
-  "alto": 1034,
-  "cuidados": "la coronilla llego cortada al ras, muy poco",
+  "alto": 1039,
+  "cuidados": "",
   "usos": [
    "2026-12-03"
+  ],
+  "pies": [
+   [
+    -0.233,
+    0.049,
+    0.198
+   ],
+   [
+    0.118,
+    0.0,
+    0.206
+   ]
   ]
  },
  {
@@ -1087,6 +1099,18 @@
   "cuidados": "607 px de alto",
   "usos": [
    "2026-12-16"
+  ],
+  "pies": [
+   [
+    -0.178,
+    0.002,
+    0.151
+   ],
+   [
+    0.241,
+    0.005,
+    0.183
+   ]
   ]
  },
  {
@@ -1098,9 +1122,21 @@
   "colores": "celeste, azul petróleo, lila, blanco, oliva",
   "ancho": 551,
   "alto": 1100,
-  "cuidados": "piel pasada de beige verdoso a tono natural; el pelo llegó cortado al ras arriba y se redondeó",
+  "cuidados": "piel pasada de beige verdoso a tono natural",
   "usos": [
    "2026-11-24"
+  ],
+  "pies": [
+   [
+    -0.15,
+    0.02,
+    0.149
+   ],
+   [
+    0.155,
+    0.001,
+    0.137
+   ]
   ]
  },
  {
@@ -1115,6 +1151,18 @@
   "cuidados": "piel aclarada de amarillo a tono natural (distinta a la del video ya publicado)",
   "usos": [
    "2026-12-24"
+  ],
+  "pies": [
+   [
+    -0.149,
+    0.003,
+    0.177
+   ],
+   [
+    0.178,
+    0.0,
+    0.19
+   ]
   ]
  },
  {
@@ -1130,6 +1178,18 @@
   "usos": [
    "2026-12-18",
    "2026-12-22"
+  ],
+  "pies": [
+   [
+    -0.149,
+    0.001,
+    0.143
+   ],
+   [
+    0.182,
+    0.006,
+    0.168
+   ]
   ]
  },
  {
@@ -1144,6 +1204,18 @@
   "cuidados": "",
   "usos": [
    "2026-12-09"
+  ],
+  "pies": [
+   [
+    -0.197,
+    0.002,
+    0.171
+   ],
+   [
+    0.19,
+    0.004,
+    0.163
+   ]
   ]
  },
  {
@@ -1155,9 +1227,21 @@
   "colores": "azul grisáceo, naranja tostado, blanco, marrón",
   "ancho": 714,
   "alto": 1100,
-  "cuidados": "piel pasada de rojizo a tono natural (distinta a la del video ya publicado); ojos sin dibujar; pelo cortado al ras arriba, redondeado",
+  "cuidados": "piel pasada de rojizo a tono natural (distinta a la del video ya publicado); ojos sin dibujar",
   "usos": [
    "2026-12-30"
+  ],
+  "pies": [
+   [
+    -0.144,
+    0.064,
+    0.147
+   ],
+   [
+    0.126,
+    0.001,
+    0.126
+   ]
   ]
  },
  {
@@ -1170,7 +1254,19 @@
   "ancho": 445,
   "alto": 1100,
   "cuidados": "piel, cejas y barba retocadas (eran malva y verdoso); el bigote es un taquito blanco bajo la nariz, algo raro en primer plano; ojos sin dibujar",
-  "usos": []
+  "usos": [],
+  "pies": [
+   [
+    -0.256,
+    0.035,
+    0.251
+   ],
+   [
+    0.118,
+    0.0,
+    0.18
+   ]
+  ]
  },
  {
   "nombre": "abuelo-leyendo-buzo-amarillo-gorro-rojo",
@@ -1180,9 +1276,23 @@
   "pose": "De pie, de frente, sostiene la tarjeta con las dos manos; mira al frente; se ven los pies",
   "colores": "amarillo, rojo, azul petroleo, blanco, marron",
   "ancho": 600,
-  "alto": 1100,
+  "alto": 1108,
   "cuidados": "Piel sin tocar (rosada)",
-  "usos": []
+  "usos": [
+   "2026-11-19"
+  ],
+  "pies": [
+   [
+    -0.198,
+    0.0,
+    0.124
+   ],
+   [
+    0.175,
+    0.002,
+    0.122
+   ]
+  ]
  },
  {
   "nombre": "abuelo-sombrero-lee-hoja",
@@ -1196,6 +1306,18 @@
   "cuidados": "piel pasada de oliva a tono natural (distinta a la del video ya publicado); el sombrero tapa los ojos; muy celeste: sobre el mar se pierde",
   "usos": [
    "2026-11-27"
+  ],
+  "pies": [
+   [
+    -0.114,
+    0.056,
+    0.166
+   ],
+   [
+    0.257,
+    0.001,
+    0.153
+   ]
   ]
  },
  {
@@ -1208,7 +1330,8 @@
   "ancho": 618,
   "alto": 1100,
   "cuidados": "estilo mas liso que el resto; el salvavidas tapa la punta de un zapato y no se saca; el vidrio de la botella quedo opaco",
-  "usos": []
+  "usos": [],
+  "pies": []
  },
  {
   "nombre": "chica-pelo-largo-con-lapiz",
@@ -1222,6 +1345,18 @@
   "cuidados": "604 px de alto",
   "usos": [
    "2026-12-04"
+  ],
+  "pies": [
+   [
+    -0.176,
+    0.002,
+    0.126
+   ],
+   [
+    0.228,
+    0.005,
+    0.13
+   ]
   ]
  },
  {
@@ -1236,6 +1371,18 @@
   "cuidados": "617 px de alto; es el mismo chico que «chico-saluda-remera-roja»",
   "usos": [
    "2026-12-08"
+  ],
+  "pies": [
+   [
+    -0.305,
+    0.002,
+    0.222
+   ],
+   [
+    0.292,
+    0.02,
+    0.232
+   ]
   ]
  },
  {
@@ -1250,6 +1397,18 @@
   "cuidados": "",
   "usos": [
    "2026-12-10"
+  ],
+  "pies": [
+   [
+    -0.187,
+    0.001,
+    0.171
+   ],
+   [
+    0.252,
+    0.008,
+    0.184
+   ]
   ]
  },
  {
@@ -1264,6 +1423,18 @@
   "cuidados": "613 px de alto; es el mismo chico que «chico-lee-remera-roja»",
   "usos": [
    "2026-12-08"
+  ],
+  "pies": [
+   [
+    -0.299,
+    0.017,
+    0.229
+   ],
+   [
+    0.337,
+    0.003,
+    0.18
+   ]
   ]
  },
  {
@@ -1276,7 +1447,8 @@
   "ancho": 542,
   "alto": 721,
   "cuidados": "mide solo 542x721; necesita apoyarse en algo; pies lisos sin dedos, parecen medias",
-  "usos": []
+  "usos": [],
+  "pies": []
  },
  {
   "nombre": "hombre-bigote-leyendo-libro-remera-gris",
@@ -1286,9 +1458,21 @@
   "pose": "De pie, tres cuartos, mira hacia abajo a la izquierda; ojos cerrados; se ven los pies",
   "colores": "gris, rojo, beige, negro",
   "ancho": 392,
-  "alto": 1026,
+  "alto": 1033,
   "cuidados": "Piel gris tenida a real y pelo azul a negro; se borro un punto suelto sobre el ojo. Queda un filo claro finito en el borde interno de la pierna derecha, solo se nota muy ampliado",
-  "usos": []
+  "usos": [],
+  "pies": [
+   [
+    -0.11,
+    0.042,
+    0.189
+   ],
+   [
+    0.287,
+    0.001,
+    0.17
+   ]
+  ]
  },
  {
   "nombre": "hombre-bigote-leyendo-remera-rayada",
@@ -1298,9 +1482,21 @@
   "pose": "De pie, tres cuartos, mira hacia abajo a la izquierda; se ven los pies",
   "colores": "amarillo, rojo ladrillo, oliva, negro",
   "ancho": 409,
-  "alto": 989,
-  "cuidados": "Piel mostaza tenida a real, parpados blancos a color piel y pelo azul a negro",
-  "usos": []
+  "alto": 998,
+  "cuidados": "Piel mostaza tenida a real y pelo azul a negro",
+  "usos": [],
+  "pies": [
+   [
+    -0.235,
+    0.055,
+    0.191
+   ],
+   [
+    0.148,
+    0.0,
+    0.209
+   ]
+  ]
  },
  {
   "nombre": "hombre-bigote-remera-a-rayas-lee",
@@ -1312,7 +1508,19 @@
   "ancho": 371,
   "alto": 891,
   "cuidados": "piel gris teñida a morena; mide solo 371x891, no ampliar mucho",
-  "usos": []
+  "usos": [],
+  "pies": [
+   [
+    -0.268,
+    0.039,
+    0.206
+   ],
+   [
+    0.177,
+    0.001,
+    0.153
+   ]
+  ]
  },
  {
   "nombre": "hombre-gorro-lee-libro-grande",
@@ -1324,7 +1532,8 @@
   "ancho": 868,
   "alto": 1100,
   "cuidados": "no tiene piernas: usar con el borde de abajo tapado o apoyado en la arena; barba y manos eran celestes y se tiñeron, queda un hilo verdoso bajo el gorro y el bigote; interior del libro sin texto",
-  "usos": []
+  "usos": [],
+  "pies": []
  },
  {
   "nombre": "hombre-gorro-mostaza-lee-hoja",
@@ -1336,7 +1545,19 @@
   "ancho": 588,
   "alto": 1100,
   "cuidados": "piel mostaza y barba celeste teñidas a tono natural; queda un reflejo amarillento muy leve alrededor de las manos; la hoja es chica",
-  "usos": []
+  "usos": [],
+  "pies": [
+   [
+    -0.163,
+    0.001,
+    0.181
+   ],
+   [
+    0.199,
+    0.036,
+    0.218
+   ]
+  ]
  },
  {
   "nombre": "hombre-sentado-de-espaldas-leyendo",
@@ -1348,7 +1569,8 @@
   "ancho": 587,
   "alto": 757,
   "cuidados": "Piel naranja tenida a real; la nuca quedo del color del pelo. Va apoyado en el suelo (sin banco)",
-  "usos": []
+  "usos": [],
+  "pies": []
  },
  {
   "nombre": "joven-de-espaldas-sentado-lee",
@@ -1360,7 +1582,8 @@
   "ancho": 534,
   "alto": 693,
   "cuidados": "mide solo 534x693; piel pasada de dorado a tono natural; borde de abajo del short con leve reflejo marrón de la arena original; las hojas no tienen texto",
-  "usos": []
+  "usos": [],
+  "pies": []
  },
  {
   "nombre": "joven-lee-hoja-de-pie",
@@ -1374,6 +1597,18 @@
   "cuidados": "piel pasada de caqui a tono natural (distinta a la del video ya publicado); el flequillo tapa los ojos",
   "usos": [
    "2026-12-24"
+  ],
+  "pies": [
+   [
+    -0.201,
+    0.001,
+    0.182
+   ],
+   [
+    0.221,
+    0.002,
+    0.184
+   ]
   ]
  },
  {
@@ -1386,7 +1621,19 @@
   "ancho": 377,
   "alto": 1039,
   "cuidados": "Piel amarilla tenida a real. La cara viene algo borrosa de origen y un zapato es mas oscuro que el otro: mejor en tamano medio",
-  "usos": []
+  "usos": [],
+  "pies": [
+   [
+    -0.279,
+    0.001,
+    0.201
+   ],
+   [
+    0.305,
+    0.03,
+    0.189
+   ]
+  ]
  },
  {
   "nombre": "joven-mochilero-leyendo-de-pie",
@@ -1396,9 +1643,21 @@
   "pose": "De pie, tres cuartos, mira hacia abajo a la izquierda; se ven los pies",
   "colores": "verde, oliva, marron, blanco",
   "ancho": 248,
-  "alto": 765,
+  "alto": 773,
   "cuidados": "Chico: 765 px de alto, no agrandar. Piel mostaza tenida a real; hilo verdoso donde la pierna entra en la zapatilla. Reflejo amarillento leve en las suelas",
-  "usos": []
+  "usos": [],
+  "pies": [
+   [
+    -0.327,
+    0.066,
+    0.202
+   ],
+   [
+    0.224,
+    0.0,
+    0.153
+   ]
+  ]
  },
  {
   "nombre": "joven-pensando-con-carta-pantalon-verde",
@@ -1408,10 +1667,22 @@
   "pose": "De pie, tres cuartos, dedo en la boca pensando, mira a la izquierda; se ven los pies",
   "colores": "amarillo, verde oscuro, castano, blanco",
   "ancho": 235,
-  "alto": 911,
+  "alto": 916,
   "cuidados": "Dedo tenido al color de la mano. Boca en forma de punto. Figura angosta (239 px de ancho)",
   "usos": [
    "2026-11-30"
+  ],
+  "pies": [
+   [
+    -0.255,
+    0.04,
+    0.274
+   ],
+   [
+    0.194,
+    0.0,
+    0.188
+   ]
   ]
  },
  {
@@ -1422,10 +1693,22 @@
   "pose": "de pie, mano en el mentón, duda, mira arriba a la izquierda, se ven los pies",
   "colores": "rojo, beige, blanco",
   "ancho": 188,
-  "alto": 595,
+  "alto": 600,
   "cuidados": "603 px de alto",
   "usos": [
    "2026-12-17"
+  ],
+  "pies": [
+   [
+    -0.319,
+    0.003,
+    0.205
+   ],
+   [
+    0.189,
+    0.005,
+    0.257
+   ]
   ]
  },
  {
@@ -1440,6 +1723,18 @@
   "cuidados": "567 px de alto",
   "usos": [
    "2026-12-09"
+  ],
+  "pies": [
+   [
+    -0.28,
+    0.005,
+    0.186
+   ],
+   [
+    0.207,
+    0.004,
+    0.179
+   ]
   ]
  },
  {
@@ -1454,6 +1749,18 @@
   "cuidados": "598 px de alto",
   "usos": [
    "2026-12-11"
+  ],
+  "pies": [
+   [
+    -0.139,
+    0.002,
+    0.126
+   ],
+   [
+    0.113,
+    0.012,
+    0.142
+   ]
   ]
  },
  {
@@ -1466,7 +1773,19 @@
   "ancho": 502,
   "alto": 660,
   "cuidados": "Chica: 660 px de alto, no agrandar. Manos simplificadas (tipo manopla)",
-  "usos": []
+  "usos": [],
+  "pies": [
+   [
+    -0.173,
+    0.002,
+    0.086
+   ],
+   [
+    0.16,
+    0.008,
+    0.082
+   ]
+  ]
  },
  {
   "nombre": "mujer-campera-coral-de-pie",
@@ -1480,6 +1799,18 @@
   "cuidados": "Pelo verde azulado tenido a negro y piel a un marron mas natural (en el video ya usado eran los originales)",
   "usos": [
    "2026-12-18"
+  ],
+  "pies": [
+   [
+    -0.162,
+    0.001,
+    0.169
+   ],
+   [
+    0.155,
+    0.004,
+    0.181
+   ]
   ]
  },
  {
@@ -1494,6 +1825,18 @@
   "cuidados": "Piel mostaza tenida a real (en el video ya usado estaba mostaza)",
   "usos": [
    "2026-12-31"
+  ],
+  "pies": [
+   [
+    -0.166,
+    0.052,
+    0.188
+   ],
+   [
+    0.203,
+    0.001,
+    0.202
+   ]
   ]
  },
  {
@@ -1504,9 +1847,21 @@
   "pose": "De pie, de frente, carta contra el pecho, ojos cerrados y sonrisa; se ven los pies",
   "colores": "naranja, blanco, rojo, negro",
   "ancho": 539,
-  "alto": 1092,
+  "alto": 1098,
   "cuidados": "Piel roja tenida a real, pelo azul a negro; se borro un rulito suelto junto a la boca",
-  "usos": []
+  "usos": [],
+  "pies": [
+   [
+    -0.174,
+    0.001,
+    0.151
+   ],
+   [
+    0.179,
+    0.0,
+    0.161
+   ]
+  ]
  },
  {
   "nombre": "mujer-pensando-conjunto-amarillo",
@@ -1520,6 +1875,18 @@
   "cuidados": "Nariz amarilla del dibujo original; zapatillas con reflejo celeste",
   "usos": [
    "2026-11-20"
+  ],
+  "pies": [
+   [
+    -0.274,
+    0.066,
+    0.185
+   ],
+   [
+    0.244,
+    0.001,
+    0.14
+   ]
   ]
  },
  {
@@ -1532,7 +1899,8 @@
   "ancho": 889,
   "alto": 916,
   "cuidados": "El hilo baja hasta el poste izquierdo y termina ahi. Postes de largo parejo: tapar las puntas con agua. Piel tenida a real",
-  "usos": []
+  "usos": [],
+  "pies": []
  },
  {
   "nombre": "mujer-pintora-con-pincel",
@@ -1542,9 +1910,21 @@
   "pose": "de pie, mira al frente, pincel en la mano de la izquierda, se ven los pies",
   "colores": "mostaza, verde oliva, piel clara, pelo castano",
   "ancho": 667,
-  "alto": 1092,
+  "alto": 1099,
   "cuidados": "piel recoloreada (venia amarilla); el codo de la izquierda llego cortado apenas al borde y se redondeo; calzado del mismo verde que el pantalon",
-  "usos": []
+  "usos": [],
+  "pies": [
+   [
+    -0.205,
+    0.0,
+    0.128
+   ],
+   [
+    0.223,
+    0.001,
+    0.164
+   ]
+  ]
  },
  {
   "nombre": "mujer-rodete-lee-carta",
@@ -1555,9 +1935,21 @@
   "colores": "celeste, azul, zapatos rojo coral, piel morena, pelo negro",
   "ancho": 562,
   "alto": 1100,
-  "cuidados": "pelo y piel recoloreados (venian azul y naranja fuerte); la coronilla llego cortada al ras, muy poco",
+  "cuidados": "pelo y piel recoloreados (venian azul y naranja fuerte)",
   "usos": [
    "2026-11-26"
+  ],
+  "pies": [
+   [
+    -0.198,
+    0.045,
+    0.196
+   ],
+   [
+    0.231,
+    0.0,
+    0.193
+   ]
   ]
  },
  {
@@ -1568,10 +1960,22 @@
   "pose": "de pie, mira hacia abajo a la derecha, se ven los pies",
   "colores": "amarillo, celeste, zapatillas blancas, piel morena",
   "ancho": 587,
-  "alto": 1100,
+  "alto": 1107,
   "cuidados": "los cristales de los anteojos son blancos en el original",
   "usos": [
    "2026-12-28"
+  ],
+  "pies": [
+   [
+    -0.16,
+    0.001,
+    0.163
+   ],
+   [
+    0.233,
+    0.022,
+    0.184
+   ]
   ]
  },
  {
@@ -1584,7 +1988,19 @@
   "ancho": 495,
   "alto": 1100,
   "cuidados": "piel y pelo recoloreados (venian amarillo y azul)",
-  "usos": []
+  "usos": [],
+  "pies": [
+   [
+    -0.176,
+    0.001,
+    0.121
+   ],
+   [
+    0.18,
+    0.005,
+    0.137
+   ]
+  ]
  },
  {
   "nombre": "persona-con-paraguas",
@@ -1598,6 +2014,18 @@
   "cuidados": "no se ve la cara, solo el menton",
   "usos": [
    "2026-12-21"
+  ],
+  "pies": [
+   [
+    -0.106,
+    0.0,
+    0.102
+   ],
+   [
+    0.105,
+    0.003,
+    0.112
+   ]
   ]
  },
  {
@@ -1610,7 +2038,8 @@
   "ancho": 346,
   "alto": 718,
   "cuidados": "manos y pies recoloreados (venian amarillos); el puno de la manga es una linea agregada; esta vista desde arriba, apoya mejor sobre arena que sobre un banco",
-  "usos": []
+  "usos": [],
+  "pies": []
  },
  {
   "nombre": "pescador-en-bote",
@@ -1624,7 +2053,8 @@
   "cuidados": "sin ojos: se borro un punto rojo suelto en la cara; el borde de abajo del bote es ondulado porque estaba en el agua, conviene taparlo con olas; remo cortado donde entraba al agua",
   "usos": [
    "2026-11-25"
-  ]
+  ],
+  "pies": []
  },
  {
   "nombre": "alga-celeste-en-maceta-coral",

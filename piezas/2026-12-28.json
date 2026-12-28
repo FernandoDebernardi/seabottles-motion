@@ -1,0 +1,13 @@
+{
+  "texto": "Cuando fue la última vez que hiciste algo por primera vez!?",
+  "mar_clave": "recuerdos",
+  "pais": "Argentina",
+  "bandera": "🇦🇷",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "crema", "sello": "corazonola", "tinta": "grafito", "cordel": "none", "etiqueta": "none"},
+  "origen": "Lanzada desde Argentina",
+  "clima": "despejado",
+  "momento": "noche",
+  "respuesta": {"texto": "El mes pasado me metí al mar de noche por primera vez. El agua estaba helada y no podía parar de reír.", "pais": "Chile", "bandera_codigo": "cl"},
+  "animo": "media",
+  "semilla": "2026-12-28:tcdt4j6f5gnv"
+}

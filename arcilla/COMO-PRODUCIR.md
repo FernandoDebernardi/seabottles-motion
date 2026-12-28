@@ -12,7 +12,7 @@ git clone --depth 1 https://github.com/cth9191/animate ~/animate          # moto
 mkdir -p ~/.fonts && cp ~/seabottles-motion/arcilla/base/herramientas/*.ttf ~/.fonts && fc-cache -f
 pip install --break-system-packages numpy scipy pillow opencv-python-headless fonttools
 export NODE_PATH=$(npm root -g)      # Playwright global; Chromium ya instalado en el entorno
-# taller de arcilla (piezas en 3D); necesita Python 3.13
+# taller de arcilla: SOLO si al guion le falta una pieza en el catálogo; necesita Python 3.13
 python3.13 -m venv ~/taller-venv && ~/taller-venv/bin/pip install -q bpy==5.3.1 numpy pillow scipy opencv-python-headless
 ```
 
@@ -29,15 +29,18 @@ sin repetir los ya hechos, funciones reales de la app según las preguntas frecu
 ## 3. Producir cada video (uno por guion)
 
 1. Copiar `arcilla/base/` a `arcilla/videos/<AAAA-MM-DD>-<nn>/` (la fecha es el día de publicación).
-2. **Piezas a medida en el taller de arcilla** (`arcilla/taller/`, 3D con código; reemplaza a Recraft desde el 27/12/2026 por
-   pedido de Fer). Leer `arcilla/taller/LEEME.md` entero: cómo instalarlo, qué hay hecho y cómo inventar piezas.
-   - Modelar lo que ese guion necesita: personajes, escenarios, objetos. **No usar el conector de Recraft ni mirar sus
-     créditos**, y no reemplazarlo por otro generador de imágenes pago.
-   - **Lo único que se reutiliza siempre es la botella** (la del taller, la misma en todo el video).
-   - Por cada personaje, 2 a 4 poses o expresiones para que se mueva.
-   - Primero una prueba chica (`ESCALA=.4 MUESTRAS=12`), **mirar cada pieza** sobre un fondo de color, corregir, y recién
-     después la final con `SALIDA=~/seabottles-motion/arcilla/videos/<AAAA-MM-DD>-<nn>/assets`. Ya salen recortadas: no hace falta `recorte.py`.
-   - Las piezas de Recraft que ya están en el repo son de Fer y se pueden seguir usando como fondo, sin mezclar las dos botellas.
+2. **Piezas: primero reutilizar, después modelar** (decisión de Fer del 28/12/2026). No usar el conector de Recraft ni mirar sus
+   créditos, y no reemplazarlo por otro generador de imágenes pago.
+   - **a) Catálogo.** Leer `arcilla/reutilizables/LEEME.md` entero, mirar las hojas `vista-*.jpg` y buscar con `piezas.py` quién y qué
+     cuenta ese guion y está libre ese día. Traerlo con `piezas.py traer ... --video ../videos/<AAAA-MM-DD>-<nn>`.
+   - **b) Taller 3D, solo para lo que falte** (`arcilla/taller/LEEME.md`): un gesto, un objeto o una secuencia de poses que no hay.
+     Primero una prueba chica (`ESCALA=.4 MUESTRAS=12`), **mirar cada pieza** sobre un fondo de color, corregir, y recién
+     después la final con `SALIDA=~/seabottles-motion/arcilla/videos/<AAAA-MM-DD>-<nn>/assets`.
+   - **No repetir un personaje en videos cercanos** (28 días) y **no mezclar personajes de distinto estilo en un mismo video**: si una
+     persona sale del taller, todas salen del taller. Objetos, animales y fondos se pueden combinar.
+   - **Una sola botella en todo el video:** la del catálogo si la gente es del catálogo, la del taller si la gente es del taller.
+   - Personaje del catálogo: una pose, movida con respiración, inclinación, encuadres distintos y cosas que pasan alrededor.
+     Personaje del taller: 2 a 4 poses o expresiones.
 3. Escribir las escenas en `src/` (canvas; ver `src/scenes.js` como modelo: `sprite()`, `clayCard()`, `duskRows()`,
    `birds()`, `clayFish()`, `splashClay()`, `writeOn()`). Ajustar `src/head.html`: `DURATION`, `SHOT_LIST`, `cues`.
 4. Música: `herramientas/componer_corto.py` adaptado (nueva melodía cada vez, skill «musica-gancho-corto», 120 BPM,
@@ -74,7 +77,7 @@ sin repetir los ya hechos, funciones reales de la app según las preguntas frecu
 
 ## 5. Publicar (automático)
 
-1. `git add arcilla videos/arcilla-*.mp4 && git commit -m "Arcilla: semana <fecha>" && git push` (rama `main`).
+1. (Va también `arcilla/reutilizables/catalogo.json`, que lleva la cuenta de qué salió y cuándo.) `git add arcilla videos/arcilla-*.mp4 && git commit -m "Arcilla: semana <fecha>" && git push` (rama `main`).
 2. Enlace público: `https://raw.githubusercontent.com/FernandoDebernardi/seabottles-motion/main/videos/arcilla-<fecha>-<nn>.mp4`.
 3. En Metricool (marca `@seabottles__org`, id `7607772`, zona `America/Argentina/Buenos_Aires`) crear con
    **createScheduledPost** con `autoPublish: true` y `draft: false` (NO usar createScheduledPostForReview), por cada video:

@@ -1,0 +1,1779 @@
+[
+ {
+  "nombre": "ballena-azul",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "ballena de panza rayada",
+  "pose": "de costado, mira a la izquierda, cola arriba",
+  "colores": "azul y crema",
+  "ancho": 913,
+  "alto": 790,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "cangrejo-pinzas-arriba",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "cangrejo redondo con las pinzas en alto",
+  "pose": "de frente",
+  "colores": "rojo",
+  "ancho": 290,
+  "alto": 349,
+  "cuidados": "mide 355 px: usar chico",
+  "usos": [
+   "2026-12-29"
+  ]
+ },
+ {
+  "nombre": "cangrejo-rojo",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "cangrejo con las dos pinzas arriba",
+  "pose": "visto de arriba, simétrico",
+  "colores": "rojo",
+  "ancho": 1100,
+  "alto": 932,
+  "cuidados": "visto desde arriba: queda bien apoyado en arena",
+  "usos": []
+ },
+ {
+  "nombre": "cinco-golondrinas",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "bandada de cinco golondrinas en una sola pieza",
+  "pose": "vistas desde arriba, vuelan hacia arriba",
+  "colores": "azul oscuro y crema",
+  "ancho": 1100,
+  "alto": 895,
+  "cuidados": "chicas: solo para cielo lejano",
+  "usos": []
+ },
+ {
+  "nombre": "delfin-azul",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "delfín saltando",
+  "pose": "de costado, mira a la izquierda",
+  "colores": "azul y blanco",
+  "ancho": 900,
+  "alto": 846,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "delfin-gris-saltando",
+  "tipo": "animales",
+  "estilo": "plastilina",
+  "que_se_ve": "delfín saltando",
+  "pose": "en diagonal, sube hacia la derecha",
+  "colores": "gris",
+  "ancho": 768,
+  "alto": 568,
+  "cuidados": "estilo plastilina",
+  "usos": [
+   "2026-12-14"
+  ]
+ },
+ {
+  "nombre": "estrella-de-mar-coral",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "estrella de mar con puntitos en relieve",
+  "pose": "de frente, cinco puntas",
+  "colores": "coral con puntos rosados",
+  "ancho": 907,
+  "alto": 814,
+  "cuidados": "",
+  "usos": [
+   "2026-12-02",
+   "2026-12-03"
+  ]
+ },
+ {
+  "nombre": "medusa-celeste-y-amarilla",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "medusa redonda con manchas",
+  "pose": "de costado, tentáculos abajo",
+  "colores": "celeste y mostaza",
+  "ancho": 1022,
+  "alto": 1024,
+  "cuidados": "solo bajo el agua",
+  "usos": []
+ },
+ {
+  "nombre": "medusa-violeta",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "medusa de tentáculos largos y finos",
+  "pose": "de costado, tentáculos abajo",
+  "colores": "violeta y rosa",
+  "ancho": 841,
+  "alto": 958,
+  "cuidados": "solo bajo el agua; los hilos finos se pierden si se achica",
+  "usos": []
+ },
+ {
+  "nombre": "pelicano",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "pelícano parado",
+  "pose": "de costado, mira a la izquierda, se ven las patas",
+  "colores": "crema y naranja",
+  "ancho": 918,
+  "alto": 888,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "pelicano-alas-abiertas",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "pelícano parado con un ala abierta",
+  "pose": "de costado, mira a la izquierda, se ven las patas",
+  "colores": "crema y naranja",
+  "ancho": 939,
+  "alto": 876,
+  "cuidados": "con «pelicano» hace dos poses del mismo animal",
+  "usos": []
+ },
+ {
+  "nombre": "pez-amarillo-y-azul",
+  "tipo": "animales",
+  "estilo": "plastilina",
+  "que_se_ve": "pez a rayas",
+  "pose": "de costado, mira a la derecha",
+  "colores": "amarillo y azul",
+  "ancho": 871,
+  "alto": 386,
+  "cuidados": "estilo plastilina",
+  "usos": [
+   "2026-12-07"
+  ]
+ },
+ {
+  "nombre": "pez-mostaza",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "pez liso redondeado con ojos en relieve",
+  "pose": "de costado, mira a la izquierda, cola a la derecha",
+  "colores": "mostaza",
+  "ancho": 494,
+  "alto": 317,
+  "cuidados": "chico: 494 px de ancho; el bultito arriba a la izquierda es el otro ojo",
+  "usos": [
+   "2026-12-25"
+  ]
+ },
+ {
+  "nombre": "pez-naranja",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "pez con escamas",
+  "pose": "de costado, mira a la izquierda",
+  "colores": "naranja",
+  "ancho": 923,
+  "alto": 686,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "pulpo-lila",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "pulpo con ocho tentáculos enrulados y ventosas rosadas, ojos entrecerrados",
+  "pose": "de frente, tentáculos abiertos",
+  "colores": "lila y rosa",
+  "ancho": 1100,
+  "alto": 992,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "pulpo-naranja",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "pulpo simpático de ocho tentáculos",
+  "pose": "de frente, mira a la izquierda",
+  "colores": "naranja",
+  "ancho": 816,
+  "alto": 865,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "tiburon-sonriente",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "tiburón sonriente",
+  "pose": "en diagonal, mira a la derecha",
+  "colores": "azul y crema",
+  "ancho": 953,
+  "alto": 820,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "tortuga-marina-realista",
+  "tipo": "animales",
+  "estilo": "plastilina",
+  "que_se_ve": "tortuga marina nadando",
+  "pose": "de costado, mira a la derecha",
+  "colores": "verde y marrón",
+  "ancho": 861,
+  "alto": 369,
+  "cuidados": "estilo plastilina, brillante",
+  "usos": [
+   "2026-12-07"
+  ]
+ },
+ {
+  "nombre": "tortuga-verde-nadando",
+  "tipo": "animales",
+  "estilo": "suave",
+  "que_se_ve": "tortuga marina nadando",
+  "pose": "de costado, mira a la izquierda",
+  "colores": "verde y marrón",
+  "ancho": 958,
+  "alto": 697,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "ancla-gris",
+  "tipo": "barcos-y-faros",
+  "estilo": "suave",
+  "que_se_ve": "ancla de arcilla con argolla y dos puntas",
+  "pose": "inclinada, argolla arriba a la derecha",
+  "colores": "gris hierro",
+  "ancho": 919,
+  "alto": 915,
+  "cuidados": "original celeste; se tiñó a gris hierro",
+  "usos": []
+ },
+ {
+  "nombre": "barco-de-papel",
+  "tipo": "barcos-y-faros",
+  "estilo": "suave",
+  "que_se_ve": "barquito de papel con banderín",
+  "pose": "de costado",
+  "colores": "crema y verde agua",
+  "ancho": 962,
+  "alto": 835,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "barquito-verde-y-celeste",
+  "tipo": "barcos-y-faros",
+  "estilo": "suave",
+  "que_se_ve": "barquito de juguete con dos velas crema, mástil naranja y banderín verde",
+  "pose": "de costado, banderín hacia la derecha",
+  "colores": "verde lima, celeste, crema, naranja",
+  "ancho": 1024,
+  "alto": 1009,
+  "cuidados": "se le quitaron el sol y la nube que lo acompañaban",
+  "usos": []
+ },
+ {
+  "nombre": "boya-con-bandera",
+  "tipo": "barcos-y-faros",
+  "estilo": "suave",
+  "que_se_ve": "boya con banderín",
+  "pose": "de frente, apenas de arriba",
+  "colores": "celeste, crema, coral",
+  "ancho": 862,
+  "alto": 872,
+  "cuidados": "va en el agua, con una ola tapando el borde de abajo",
+  "usos": []
+ },
+ {
+  "nombre": "catalejo-de-costado",
+  "tipo": "barcos-y-faros",
+  "estilo": "suave",
+  "que_se_ve": "catalejo plegable de cuatro tramos con aros",
+  "pose": "horizontal, boca ancha a la derecha",
+  "colores": "amarillo mostaza y azul petróleo",
+  "ancho": 393,
+  "alto": 239,
+  "cuidados": "chico: 393 px de ancho, no agrandar mucho",
+  "usos": []
+ },
+ {
+  "nombre": "catalejo-inclinado",
+  "tipo": "barcos-y-faros",
+  "estilo": "suave",
+  "que_se_ve": "catalejo con lente de vidrio y aros",
+  "pose": "apunta arriba a la derecha, se ve la lente",
+  "colores": "amarillo mostaza y azul petróleo",
+  "ancho": 555,
+  "alto": 697,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "faro-a-rayas-rojo",
+  "tipo": "barcos-y-faros",
+  "estilo": "suave",
+  "que_se_ve": "faro a rayas rojas y celeste claro con techo verde azulado",
+  "pose": "parado, de frente",
+  "colores": "rojo ladrillo, celeste claro, verde azulado",
+  "ancho": 418,
+  "alto": 1100,
+  "cuidados": "la bolita de la punta toca el límite del original",
+  "usos": []
+ },
+ {
+  "nombre": "faro-amarillo-con-rocas",
+  "tipo": "barcos-y-faros",
+  "estilo": "suave",
+  "que_se_ve": "faro blanco con franja terracota, techo, balcón y puerta amarillos, y tres rocas grises al pie",
+  "pose": "parado, de frente",
+  "colores": "blanco, amarillo, terracota, gris",
+  "ancho": 605,
+  "alto": 1100,
+  "cuidados": "acá está entero, con base y rocas; dos de las rocas tienen un tinte celeste abajo",
+  "usos": [
+   "2026-12-18"
+  ]
+ },
+ {
+  "nombre": "faro-en-isla-de-arena",
+  "tipo": "barcos-y-faros",
+  "estilo": "suave",
+  "que_se_ve": "faro chico a rayas sobre una islita con arbustos y una ola",
+  "pose": "de frente",
+  "colores": "naranja, crema, verde, celeste",
+  "ancho": 1024,
+  "alto": 1024,
+  "cuidados": "más plano y colorido que el resto; la isla ya trae su arena y su agua",
+  "usos": []
+ },
+ {
+  "nombre": "faro-rojo-sobre-rocas",
+  "tipo": "barcos-y-faros",
+  "estilo": "plastilina",
+  "que_se_ve": "faro a rayas rojas y blancas sobre rocas grises",
+  "pose": "de frente",
+  "colores": "rojo, blanco, gris",
+  "ancho": 328,
+  "alto": 551,
+  "cuidados": "estilo plastilina",
+  "usos": [
+   "2026-12-10"
+  ]
+ },
+ {
+  "nombre": "salvavidas-blanco-y-rojo",
+  "tipo": "barcos-y-faros",
+  "estilo": "suave",
+  "que_se_ve": "salvavidas redondo con cuatro franjas",
+  "pose": "acostado, visto de arriba y de frente",
+  "colores": "blanco y rojo",
+  "ancho": 908,
+  "alto": 557,
+  "cuidados": "original celeste con franjas bordó y una blanca; se tiñó a blanco y rojo; el hueco es transparente",
+  "usos": []
+ },
+ {
+  "nombre": "salvavidas-rojo-de-frente",
+  "tipo": "barcos-y-faros",
+  "estilo": "suave",
+  "que_se_ve": "salvavidas con soga",
+  "pose": "de frente, como colgado",
+  "colores": "rojo y crema",
+  "ancho": 1099,
+  "alto": 1100,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "velero-de-madera",
+  "tipo": "barcos-y-faros",
+  "estilo": "suave",
+  "que_se_ve": "velero de madera con dos velas",
+  "pose": "de costado en diagonal, proa a la derecha",
+  "colores": "madera, crema, banderín rojo",
+  "ancho": 709,
+  "alto": 918,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "velero-lima",
+  "tipo": "barcos-y-faros",
+  "estilo": "suave",
+  "que_se_ve": "velero de casco lima con una vela grande y dos chicas celestes",
+  "pose": "de costado en diagonal, proa a la izquierda",
+  "colores": "lima y celeste",
+  "ancho": 554,
+  "alto": 752,
+  "cuidados": "",
+  "usos": [
+   "2026-12-22"
+  ]
+ },
+ {
+  "nombre": "velero-rojo",
+  "tipo": "barcos-y-faros",
+  "estilo": "plastilina",
+  "que_se_ve": "velero de casco rojo y una vela",
+  "pose": "de costado",
+  "colores": "rojo y blanco",
+  "ancho": 686,
+  "alto": 650,
+  "cuidados": "estilo plastilina; tapar el borde de abajo con una ola",
+  "usos": [
+   "2026-12-14"
+  ]
+ },
+ {
+  "nombre": "botella",
+  "tipo": "botellas",
+  "estilo": "suave",
+  "que_se_ve": "LA botella de la serie: vidrio verde agua con corcho, cordel naranja y papel enrollado adentro",
+  "pose": "acostada en diagonal, corcho arriba a la derecha, boca del fondo abajo a la izquierda",
+  "colores": "verde agua, papel blanco, corcho marrón, cordel naranja",
+  "ancho": 931,
+  "alto": 812,
+  "cuidados": "mide 931x812 (el original no da 1100); el vidrio es opaco, no se ve el fondo a través; se corrigió a verde agua la arena amarilla que se traslucía",
+  "usos": [
+   "2026-11-20",
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-28",
+   "2026-12-29",
+   "2026-12-30",
+   "2026-12-31"
+  ]
+ },
+ {
+  "nombre": "botella-celeste-parada",
+  "tipo": "botellas",
+  "estilo": "suave",
+  "que_se_ve": "botella celeste lisa y opaca con corcho, sin mensaje",
+  "pose": "parada, de frente",
+  "colores": "celeste verdoso, corcho claro",
+  "ancho": 355,
+  "alto": 960,
+  "cuidados": "no se ve nada adentro",
+  "usos": []
+ },
+ {
+  "nombre": "botella-con-mono-amarillo-y-arcilla",
+  "tipo": "botellas",
+  "estilo": "suave",
+  "que_se_ve": "botella con moño, pincel y arcilla amarilla al lado",
+  "pose": "parada, de frente",
+  "colores": "verde agua y mostaza",
+  "ancho": 1018,
+  "alto": 1024,
+  "cuidados": "solo para hablar de decorar la botella; no es la botella de la serie",
+  "usos": []
+ },
+ {
+  "nombre": "botella-con-mono-y-pincel",
+  "tipo": "botellas",
+  "estilo": "suave",
+  "que_se_ve": "botella con moño, pincel y bolita de arcilla al lado",
+  "pose": "parada, de frente",
+  "colores": "verde agua y mostaza",
+  "ancho": 987,
+  "alto": 985,
+  "cuidados": "solo para hablar de decorar la botella; no es la botella de la serie",
+  "usos": []
+ },
+ {
+  "nombre": "corcho",
+  "tipo": "botellas",
+  "estilo": "suave",
+  "que_se_ve": "tapón de corcho suelto, liso",
+  "pose": "apenas inclinado",
+  "colores": "marrón corcho",
+  "ancho": 576,
+  "alto": 723,
+  "cuidados": "muy grande en su cuadro: usar chico",
+  "usos": []
+ },
+ {
+  "nombre": "dos-botellas-celestes",
+  "tipo": "botellas",
+  "estilo": "suave",
+  "que_se_ve": "dos botellas celestes opacas con corcho, una parada y otra acostada detrás",
+  "pose": "la parada a la derecha; la acostada apunta con el corcho a la izquierda",
+  "colores": "celeste, turquesa, corcho claro",
+  "ancho": 856,
+  "alto": 960,
+  "cuidados": "la de atrás está algo desenfocada en el original y tapada en parte por la otra",
+  "usos": []
+ },
+ {
+  "nombre": "papel-enrollado-con-cordel",
+  "tipo": "botellas",
+  "estilo": "suave",
+  "que_se_ve": "carta enrollada atada con un cordel",
+  "pose": "inclinada, extremo abierto arriba a la derecha",
+  "colores": "crema y mostaza",
+  "ancho": 907,
+  "alto": 915,
+  "cuidados": "tenía manchas verdes: se tiñeron a crema y queda alguna zona apenas más gris",
+  "usos": []
+ },
+ {
+  "nombre": "pergamino-abierto-vertical",
+  "tipo": "botellas",
+  "estilo": "suave",
+  "que_se_ve": "pergamino abierto en blanco, con rollo arriba y abajo",
+  "pose": "vertical, de frente",
+  "colores": "crema",
+  "ancho": 532,
+  "alto": 1028,
+  "cuidados": "liso: sirve para poner texto encima",
+  "usos": []
+ },
+ {
+  "nombre": "pergamino-desplegado",
+  "tipo": "botellas",
+  "estilo": "suave",
+  "que_se_ve": "pergamino desplegado en blanco, con ejes",
+  "pose": "de pie, de tres cuartos, el rollo de abajo sale a la izquierda",
+  "colores": "crema",
+  "ancho": 819,
+  "alto": 1100,
+  "cuidados": "original con papel celeste; se tiñó a crema",
+  "usos": []
+ },
+ {
+  "nombre": "arbol-de-copa-ancha",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "árbol de copa ancha con raíces a la vista",
+  "pose": "de frente",
+  "colores": "verde y marrón",
+  "ancho": 696,
+  "alto": 878,
+  "cuidados": "apoyar las raíces en el suelo",
+  "usos": [
+   "2026-12-30"
+  ]
+ },
+ {
+  "nombre": "arbol-de-invierno",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "árbol de copa gris nevada",
+  "pose": "de frente",
+  "colores": "gris claro y marrón",
+  "ancho": 388,
+  "alto": 525,
+  "cuidados": "el tronco termina recto: tiene que entrar en el suelo",
+  "usos": [
+   "2026-11-26"
+  ]
+ },
+ {
+  "nombre": "arbol-de-otono",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "árbol de copa naranja",
+  "pose": "de frente",
+  "colores": "naranja y marrón",
+  "ancho": 388,
+  "alto": 525,
+  "cuidados": "el tronco termina recto: tiene que entrar en el suelo",
+  "usos": [
+   "2026-11-26"
+  ]
+ },
+ {
+  "nombre": "arbol-de-verano",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "árbol de copa verde",
+  "pose": "de frente",
+  "colores": "verde y marrón",
+  "ancho": 388,
+  "alto": 525,
+  "cuidados": "el tronco termina recto: tiene que entrar en el suelo",
+  "usos": [
+   "2026-11-26"
+  ]
+ },
+ {
+  "nombre": "fogata-apagada",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "piedras en ronda con leños y humo",
+  "pose": "de frente",
+  "colores": "gris y marrón",
+  "ancho": 1100,
+  "alto": 808,
+  "cuidados": "con «fogata-encendida» hace el antes y el después",
+  "usos": []
+ },
+ {
+  "nombre": "fogata-encendida",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "piedras en ronda con leños y fuego",
+  "pose": "de frente",
+  "colores": "gris, marrón y naranja",
+  "ancho": 1057,
+  "alto": 1100,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "globo-aerostatico",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "globo aerostático a rayas con canasta de mimbre vacía",
+  "pose": "de frente, flotando",
+  "colores": "coral claro, crema y mimbre",
+  "ancho": 643,
+  "alto": 933,
+  "cuidados": "más realista que las demás piezas; cuerdas finas que se pierden si se achica mucho",
+  "usos": []
+ },
+ {
+  "nombre": "luna-con-tres-estrellas",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "plastilina",
+  "que_se_ve": "luna creciente con tres estrellas sueltas",
+  "pose": "de frente",
+  "colores": "amarillo claro",
+  "ancho": 790,
+  "alto": 774,
+  "cuidados": "solo en escenas de noche",
+  "usos": [
+   "2026-12-16"
+  ]
+ },
+ {
+  "nombre": "mundo-con-botellas-y-ruta",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "planeta con botellas y una línea de puntos que lo rodea",
+  "pose": "redondo",
+  "colores": "celeste fuerte y lima",
+  "ancho": 787,
+  "alto": 725,
+  "cuidados": "brillante, tipo 3D liso; el aro fino se pierde si se achica",
+  "usos": []
+ },
+ {
+  "nombre": "mundo-con-cuatro-botellas",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "planeta con botellas de papel clavadas en los continentes",
+  "pose": "redondo",
+  "colores": "azul verdoso y crema",
+  "ancho": 825,
+  "alto": 830,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "mundo-con-nubes-y-estrellas",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "planeta con nubes y estrellas en relieve",
+  "pose": "redondo",
+  "colores": "azul verdoso y crema",
+  "ancho": 726,
+  "alto": 707,
+  "cuidados": "",
+  "usos": [
+   "2026-11-20",
+   "2026-11-27"
+  ]
+ },
+ {
+  "nombre": "mundo-de-plastilina",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "plastilina",
+  "que_se_ve": "planeta con nubes",
+  "pose": "redondo, se ve América",
+  "colores": "celeste, verde, blanco",
+  "ancho": 415,
+  "alto": 442,
+  "cuidados": "mide 440 px: no agrandar",
+  "usos": [
+   "2026-12-17"
+  ]
+ },
+ {
+  "nombre": "nube-celeste-con-viento",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "nube con dos soplos de viento enrulados",
+  "pose": "de frente, sopla a la derecha",
+  "colores": "celeste",
+  "ancho": 1021,
+  "alto": 1006,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "nube-celeste-lisa",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "nube lisa",
+  "pose": "de frente",
+  "colores": "celeste verdoso",
+  "ancho": 207,
+  "alto": 140,
+  "cuidados": "mide 213 px: solo de fondo",
+  "usos": [
+   "2026-11-25"
+  ]
+ },
+ {
+  "nombre": "nube-crema-con-viento",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "nube con tres soplos de viento enrulados",
+  "pose": "de frente, sopla a la derecha",
+  "colores": "crema y azul verdoso",
+  "ancho": 971,
+  "alto": 881,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "paisaje-sol-nubes-y-loma",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "escena plana: sol con rayos, cielo celeste, dos nubes crema y loma verde",
+  "pose": "de frente",
+  "colores": "naranja, celeste, crema, verde",
+  "ancho": 1014,
+  "alto": 1013,
+  "cuidados": "es una escena entera, no un objeto; seis rayos quedan sueltos sobre el fondo",
+  "usos": []
+ },
+ {
+  "nombre": "palmera",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "plastilina",
+  "que_se_ve": "palmera con su montoncito de arena",
+  "pose": "de frente",
+  "colores": "marrón, verde, amarillo",
+  "ancho": 317,
+  "alto": 628,
+  "cuidados": "estilo plastilina; apoyarla en la arena",
+  "usos": [
+   "2026-12-08",
+   "2026-12-09"
+  ]
+ },
+ {
+  "nombre": "planeta-tierra-con-nubes",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "globo terráqueo liso con continentes verdes y nubes",
+  "pose": "redondo, algo inclinado",
+  "colores": "azul, lima, menta",
+  "ancho": 914,
+  "alto": 902,
+  "cuidados": "los continentes son inventados, no es un mapa real",
+  "usos": []
+ },
+ {
+  "nombre": "sol-con-rayos",
+  "tipo": "cielo-y-naturaleza",
+  "estilo": "suave",
+  "que_se_ve": "sol redondo con diez rayos sueltos",
+  "pose": "de frente",
+  "colores": "naranja y amarillo claro",
+  "ancho": 681,
+  "alto": 629,
+  "cuidados": "sacado del paisaje; el disco se recortó con un círculo",
+  "usos": []
+ },
+ {
+  "nombre": "mano-escribiendo-lapiz-amarillo",
+  "tipo": "manos",
+  "estilo": "suave",
+  "que_se_ve": "mano derecha con lapiz amarillo de punta verde, sin manga",
+  "pose": "Escribiendo, entra desde la derecha; la punta apunta abajo a la izquierda",
+  "colores": "piel, amarillo",
+  "ancho": 774,
+  "alto": 644,
+  "cuidados": "Color naranja tenido a piel real. La muneca termina en corte recto a la derecha: taparla con el borde del cuadro o una manga",
+  "usos": [
+   "2026-12-21"
+  ]
+ },
+ {
+  "nombre": "mano-escribiendo-punio-azul",
+  "tipo": "manos",
+  "estilo": "suave",
+  "que_se_ve": "mano derecha con lapiz amarillo de goma celeste y puno azul petroleo",
+  "pose": "Escribiendo, entra desde la derecha; la punta apunta abajo a la izquierda",
+  "colores": "piel, azul petroleo, amarillo, celeste",
+  "ancho": 850,
+  "alto": 865,
+  "cuidados": "Mano celeste tenida a piel real. El puno termina en corte recto: taparlo con el borde del cuadro",
+  "usos": []
+ },
+ {
+  "nombre": "mano-escribiendo-punio-tejido",
+  "tipo": "manos",
+  "estilo": "suave",
+  "que_se_ve": "mano con lápiz amarillo y puño tejido azul petróleo",
+  "pose": "escribe, entra desde la derecha, punta abajo a la izquierda",
+  "colores": "piel, amarillo, azul petróleo",
+  "ancho": 462,
+  "alto": 569,
+  "cuidados": "es la que ya usan casi todos los videos; el puño termina recto: llevarlo fuera del cuadro",
+  "usos": [
+   "2026-11-20",
+   "2026-11-24",
+   "2026-11-26",
+   "2026-11-27",
+   "2026-12-31"
+  ]
+ },
+ {
+  "nombre": "avion-de-papel-azul",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "avión de papel",
+  "pose": "vuela hacia arriba a la derecha",
+  "colores": "azul",
+  "ancho": 637,
+  "alto": 388,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "candado-abierto",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "candado abierto con ojo de cerradura",
+  "pose": "de tres cuartos, arco abierto a la izquierda",
+  "colores": "amarillo dorado y gris",
+  "ancho": 471,
+  "alto": 716,
+  "cuidados": "contorno de abajo trazado a mano; arco apenas recto arriba (tocaba el límite del cuadro)",
+  "usos": []
+ },
+ {
+  "nombre": "cofre-abierto-con-concha",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "cofre abierto con una concha rosada adentro y una perla de broche",
+  "pose": "de tres cuartos, tapa abierta hacia la izquierda",
+  "colores": "coral, naranja y celeste",
+  "ancho": 1016,
+  "alto": 1016,
+  "cuidados": "colores de fantasía (coral y celeste), no madera; borde superior de la tapa apenas recto porque el original llega al límite del cuadro",
+  "usos": []
+ },
+ {
+  "nombre": "cofre-celeste-con-concha",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "cofre abierto con una concha y una perla",
+  "pose": "de tres cuartos",
+  "colores": "celeste y mostaza",
+  "ancho": 965,
+  "alto": 987,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "corazon-rojo",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "corazón brillante",
+  "pose": "de frente",
+  "colores": "rojo",
+  "ancho": 460,
+  "alto": 470,
+  "cuidados": "nunca entre dos personas (regla: nada romántico)",
+  "usos": [
+   "2026-11-23"
+  ]
+ },
+ {
+  "nombre": "estante-celeste",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "estante vacío de tres tablas",
+  "pose": "de pie, de tres cuartos",
+  "colores": "celeste",
+  "ancho": 740,
+  "alto": 851,
+  "cuidados": "sin la arena ni la estrella; los huecos son transparentes; esquina superior apenas recta (tocaba el límite del cuadro)",
+  "usos": []
+ },
+ {
+  "nombre": "farol-encendido",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "farol con manija y luz amarilla adentro",
+  "pose": "de pie, de frente",
+  "colores": "celeste, vidrio beige y luz amarilla",
+  "ancho": 628,
+  "alto": 1100,
+  "cuidados": "el vidrio es opaco; manija apenas recta arriba (tocaba el límite del cuadro); no trae sombra",
+  "usos": [
+   "2026-12-03"
+  ]
+ },
+ {
+  "nombre": "lapiz-amarillo",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "lápiz con goma rosa y virola metálica",
+  "pose": "en diagonal, punta abajo a la izquierda",
+  "colores": "amarillo, rosa y gris",
+  "ancho": 767,
+  "alto": 412,
+  "cuidados": "la punta es amarilla, no de grafito; contorno trazado a mano",
+  "usos": []
+ },
+ {
+  "nombre": "lapiz-y-papel",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "lápiz gordo sobre un papel",
+  "pose": "en diagonal, punta abajo a la izquierda",
+  "colores": "amarillo y naranja",
+  "ancho": 500,
+  "alto": 460,
+  "cuidados": "mide 500 px: no agrandar",
+  "usos": []
+ },
+ {
+  "nombre": "libro-con-senalador",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "libro cerrado de tapa lisa con señalador de cinta",
+  "pose": "acostado de tres cuartos, señalador hacia abajo",
+  "colores": "verde azulado, hojas crema, cinta roja",
+  "ancho": 824,
+  "alto": 851,
+  "cuidados": "la cinta sobresale por abajo: apoyarlo dejando que cuelgue sobre algo",
+  "usos": []
+ },
+ {
+  "nombre": "lupa",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "lupa con mango de madera",
+  "pose": "mango abajo a la derecha",
+  "colores": "aro azul, mango marrón, vidrio translúcido",
+  "ancho": 900,
+  "alto": 875,
+  "cuidados": "el vidrio se rehizo liso y translúcido (38 %): deja ver lo de atrás pero sin aumento; reflejo amarillento abajo del aro",
+  "usos": []
+ },
+ {
+  "nombre": "mesa-celeste-con-taza",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "mesa baja con taza y maceta",
+  "pose": "vista de arriba en diagonal",
+  "colores": "celeste, coral y crema",
+  "ancho": 729,
+  "alto": 524,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "paleta-de-pintor",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "paleta de pintor con cinco pinturas y un pincel encima",
+  "pose": "acostada, pincel hacia arriba a la derecha",
+  "colores": "celeste, mostaza, azul, verde, amarillo y rojo ladrillo",
+  "ancho": 1100,
+  "alto": 596,
+  "cuidados": "el pincel deja su sombra sobre la paleta",
+  "usos": [
+   "2026-12-04"
+  ]
+ },
+ {
+  "nombre": "reloj-de-arena",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "reloj de arena con arena cayendo",
+  "pose": "de pie, visto apenas de arriba",
+  "colores": "coral y celeste",
+  "ancho": 719,
+  "alto": 1100,
+  "cuidados": "el vidrio es opaco; tapa apenas recta arriba (tocaba el límite del cuadro)",
+  "usos": [
+   "2026-11-27"
+  ]
+ },
+ {
+  "nombre": "sello-de-lacre-con-ola",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "sello de lacre con sol y olas en relieve",
+  "pose": "de frente",
+  "colores": "coral",
+  "ancho": 302,
+  "alto": 315,
+  "cuidados": "mide 309 px: usar chico",
+  "usos": [
+   "2026-12-04"
+  ]
+ },
+ {
+  "nombre": "vela-celeste",
+  "tipo": "objetos",
+  "estilo": "suave",
+  "que_se_ve": "vela derretida encendida",
+  "pose": "de pie",
+  "colores": "celeste y naranja",
+  "ancho": 587,
+  "alto": 826,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "abuela-lee-carta",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "mujer mayor de pelo gris y anteojos, buzo verde agua, lee una hoja",
+  "pose": "de pie, de tres cuartos, mira hacia abajo a la izquierda, se ven los pies",
+  "colores": "verde agua, pantalon azul grisaceo, zapatos blancos, piel oscura, pelo gris",
+  "ancho": 377,
+  "alto": 1034,
+  "cuidados": "la coronilla llego cortada al ras, muy poco",
+  "usos": [
+   "2026-12-03"
+  ]
+ },
+ {
+  "nombre": "abuela-lee-saco-verde",
+  "tipo": "personajes",
+  "estilo": "plastilina",
+  "que_se_ve": "abuela de pelo blanco y lentes, saco verde, pollera gris, con una tarjeta",
+  "pose": "de pie, de frente, lee, se ven los pies",
+  "colores": "verde, gris, blanco",
+  "ancho": 255,
+  "alto": 599,
+  "cuidados": "607 px de alto",
+  "usos": [
+   "2026-12-16"
+  ]
+ },
+ {
+  "nombre": "abuela-pelo-blanco-con-carta-enrollada",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "mujer mayor de pelo blanco, lentes redondos, saco celeste con cuello lila, pollera azul petróleo, zapatos oliva; sostiene una hoja enrollada",
+  "pose": "De pie, abraza el rollo contra el pecho, sonríe; cara levemente a la izquierda; se ven los pies",
+  "colores": "celeste, azul petróleo, lila, blanco, oliva",
+  "ancho": 551,
+  "alto": 1100,
+  "cuidados": "piel pasada de beige verdoso a tono natural; el pelo llegó cortado al ras arriba y se redondeó",
+  "usos": [
+   "2026-11-24"
+  ]
+ },
+ {
+  "nombre": "abuela-rodete-manos-juntas",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "mujer mayor con rodete gris, lentes amarillos, buzo verde agua, pollera larga verde azulada y zapatos bordó",
+  "pose": "De pie, manos juntas bajo el mentón, boca abierta de asombro o ruego; mira de frente, apenas a la izquierda; se ven los pies",
+  "colores": "verde agua, verde azulado, gris, amarillo, bordó",
+  "ancho": 399,
+  "alto": 1100,
+  "cuidados": "piel aclarada de amarillo a tono natural (distinta a la del video ya publicado)",
+  "usos": [
+   "2026-12-24"
+  ]
+ },
+ {
+  "nombre": "abuelo-barba-manos-atras",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "hombre mayor calvo de barba blanca, buzo azul petróleo, pantalón crema, zapatos grises",
+  "pose": "De pie, manos atrás, expresión tranquila algo triste; mira de frente, apenas a la derecha; se ven los pies",
+  "colores": "azul petróleo, crema, blanco, gris",
+  "ancho": 439,
+  "alto": 1100,
+  "cuidados": "sin retoque de color; punta de los zapatos con un leve reflejo celeste de la base original",
+  "usos": [
+   "2026-12-18",
+   "2026-12-22"
+  ]
+ },
+ {
+  "nombre": "abuelo-carta-y-lapiz-buzo-azul",
+  "tipo": "personajes",
+  "estilo": "plastilina",
+  "que_se_ve": "abuelo de barba y pelo blancos, buzo azul, pantalón beige, con una carta y un lápiz",
+  "pose": "de pie, de frente, se ven los pies",
+  "colores": "azul, beige, blanco",
+  "ancho": 431,
+  "alto": 1028,
+  "cuidados": "",
+  "usos": [
+   "2026-12-09"
+  ]
+ },
+ {
+  "nombre": "abuelo-lentes-con-carta-enrollada",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "hombre mayor de pelo y barba blancos, lentes celestes, buzo azul grisáceo, pantalón naranja tostado, zapatos marrones; lleva una hoja enrollada",
+  "pose": "De pie, rollo en la mano de la izquierda de la imagen, el otro brazo colgando; mira a la izquierda; se ven los pies",
+  "colores": "azul grisáceo, naranja tostado, blanco, marrón",
+  "ancho": 714,
+  "alto": 1100,
+  "cuidados": "piel pasada de rojizo a tono natural (distinta a la del video ya publicado); ojos sin dibujar; pelo cortado al ras arriba, redondeado",
+  "usos": [
+   "2026-12-30"
+  ]
+ },
+ {
+  "nombre": "abuelo-lentes-manos-en-bolsillos",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "hombre mayor calvo de barba blanca corta, lentes redondos verde azulado, buzo verde, pantalón y zapatos oliva",
+  "pose": "De pie, manos en los bolsillos del buzo, cabeza inclinada; mira abajo a la izquierda; se ven los pies",
+  "colores": "verde, oliva, blanco",
+  "ancho": 445,
+  "alto": 1100,
+  "cuidados": "piel, cejas y barba retocadas (eran malva y verdoso); el bigote es un taquito blanco bajo la nariz, algo raro en primer plano; ojos sin dibujar",
+  "usos": []
+ },
+ {
+  "nombre": "abuelo-leyendo-buzo-amarillo-gorro-rojo",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "abuelo robusto de barba blanca, lentes redondos azules, gorro de lana rojo, buzo amarillo, pantalon azul petroleo y zapatos marrones; lee una tarjeta crema",
+  "pose": "De pie, de frente, sostiene la tarjeta con las dos manos; mira al frente; se ven los pies",
+  "colores": "amarillo, rojo, azul petroleo, blanco, marron",
+  "ancho": 600,
+  "alto": 1100,
+  "cuidados": "Piel sin tocar (rosada)",
+  "usos": []
+ },
+ {
+  "nombre": "abuelo-sombrero-lee-hoja",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "hombre mayor de sombrero celeste, barba blanca, remera celeste, pantalón verde agua, zapatos marrones; lee una hoja larga",
+  "pose": "De pie, encorvado sobre la hoja que sostiene con las dos manos; mira abajo a la izquierda; se ven los pies",
+  "colores": "celeste, verde agua, blanco, marrón",
+  "ancho": 608,
+  "alto": 1096,
+  "cuidados": "piel pasada de oliva a tono natural (distinta a la del video ya publicado); el sombrero tapa los ojos; muy celeste: sobre el mar se pierde",
+  "usos": [
+   "2026-11-27"
+  ]
+ },
+ {
+  "nombre": "cartero-verde-con-botella",
+  "tipo": "personajes",
+  "estilo": "liso",
+  "que_se_ve": "cartero joven de uniforme verde lima, bolsos grises, cartas y botella con mensaje, parado dentro de un salvavidas",
+  "pose": "de pie, mira al frente apenas a la derecha, botella en alto a la derecha, se ven los zapatos",
+  "colores": "verde lima, gris, rojo y blanco, botella turquesa",
+  "ancho": 618,
+  "alto": 1100,
+  "cuidados": "estilo mas liso que el resto; el salvavidas tapa la punta de un zapato y no se saca; el vidrio de la botella quedo opaco",
+  "usos": []
+ },
+ {
+  "nombre": "chica-pelo-largo-con-lapiz",
+  "tipo": "personajes",
+  "estilo": "plastilina",
+  "que_se_ve": "chica de pelo castaño largo, buzo amarillo, pantalón verde, con un lápiz en la mano",
+  "pose": "de pie, de frente, sonríe, se ven los pies",
+  "colores": "amarillo, verde, castaño",
+  "ancho": 292,
+  "alto": 598,
+  "cuidados": "604 px de alto",
+  "usos": [
+   "2026-12-04"
+  ]
+ },
+ {
+  "nombre": "chico-lee-remera-roja",
+  "tipo": "personajes",
+  "estilo": "plastilina",
+  "que_se_ve": "chico de rulos negros, remera roja, jean, zapatillas blancas, con un papel en las manos",
+  "pose": "de pie, de frente, lee y sonríe, se ven los pies",
+  "colores": "rojo, azul, blanco",
+  "ancho": 233,
+  "alto": 511,
+  "cuidados": "617 px de alto; es el mismo chico que «chico-saluda-remera-roja»",
+  "usos": [
+   "2026-12-08"
+  ]
+ },
+ {
+  "nombre": "chico-piensa-con-cuaderno",
+  "tipo": "personajes",
+  "estilo": "plastilina",
+  "que_se_ve": "chico de flequillo negro, buzo verde, pantalón marrón, con un cuaderno",
+  "pose": "de pie, mano en la cabeza, mira arriba a la derecha, se ven los pies",
+  "colores": "verde, marrón, blanco",
+  "ancho": 508,
+  "alto": 1072,
+  "cuidados": "",
+  "usos": [
+   "2026-12-10"
+  ]
+ },
+ {
+  "nombre": "chico-saluda-remera-roja",
+  "tipo": "personajes",
+  "estilo": "plastilina",
+  "que_se_ve": "chico de rulos negros, remera roja, jean, zapatillas blancas",
+  "pose": "de pie, brazo en alto como saludando o lanzando, sonríe, se ven los pies",
+  "colores": "rojo, azul, blanco",
+  "ancho": 239,
+  "alto": 605,
+  "cuidados": "613 px de alto; es el mismo chico que «chico-lee-remera-roja»",
+  "usos": [
+   "2026-12-08"
+  ]
+ },
+ {
+  "nombre": "chico-sentado-lee-libro",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "chico de rulos colorados, remera celeste, short gris, descalzo, lee un libro chico",
+  "pose": "Sentado en el suelo con las rodillas flexionadas, de perfil; mira a la izquierda, hacia el libro; se ven los pies",
+  "colores": "celeste, colorado, gris, crema",
+  "ancho": 542,
+  "alto": 721,
+  "cuidados": "mide solo 542x721; necesita apoyarse en algo; pies lisos sin dedos, parecen medias",
+  "usos": []
+ },
+ {
+  "nombre": "hombre-bigote-leyendo-libro-remera-gris",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "hombre adulto de bigote, pelo negro, remera gris con rayas rojas, bermuda beige y zapatos beige; lee un libro o carta abierta",
+  "pose": "De pie, tres cuartos, mira hacia abajo a la izquierda; ojos cerrados; se ven los pies",
+  "colores": "gris, rojo, beige, negro",
+  "ancho": 392,
+  "alto": 1026,
+  "cuidados": "Piel gris tenida a real y pelo azul a negro; se borro un punto suelto sobre el ojo. Queda un filo claro finito en el borde interno de la pierna derecha, solo se nota muy ampliado",
+  "usos": []
+ },
+ {
+  "nombre": "hombre-bigote-leyendo-remera-rayada",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "hombre adulto de bigote, pelo negro, remera amarilla con franjas rojas, bermuda verde oliva y ojotas; lee una hoja o tableta blanca",
+  "pose": "De pie, tres cuartos, mira hacia abajo a la izquierda; se ven los pies",
+  "colores": "amarillo, rojo ladrillo, oliva, negro",
+  "ancho": 409,
+  "alto": 989,
+  "cuidados": "Piel mostaza tenida a real, parpados blancos a color piel y pelo azul a negro",
+  "usos": []
+ },
+ {
+  "nombre": "hombre-bigote-remera-a-rayas-lee",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "hombre de pelo negro y bigote, remera blanca con rayas rojas, short azul, medias crema, zapatos mostaza; lee un libro abierto",
+  "pose": "De pie, libro con las dos manos sobre el pecho; mira de frente, expresión seria; se ven los pies",
+  "colores": "blanco, rojo oscuro, azul, crema, mostaza",
+  "ancho": 371,
+  "alto": 891,
+  "cuidados": "piel gris teñida a morena; mide solo 371x891, no ampliar mucho",
+  "usos": []
+ },
+ {
+  "nombre": "hombre-gorro-lee-libro-grande",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "hombre de gorro y lentes rojo coral, barba gris, buzo verde azulado, lee un libro grande coral",
+  "pose": "Medio cuerpo detrás del libro abierto; mira abajo a la derecha, hacia el libro; no se ven piernas ni pies",
+  "colores": "rojo coral, verde azulado, gris",
+  "ancho": 868,
+  "alto": 1100,
+  "cuidados": "no tiene piernas: usar con el borde de abajo tapado o apoyado en la arena; barba y manos eran celestes y se tiñeron, queda un hilo verdoso bajo el gorro y el bigote; interior del libro sin texto",
+  "usos": []
+ },
+ {
+  "nombre": "hombre-gorro-mostaza-lee-hoja",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "hombre mayor de gorro mostaza, lentes claros, barba gris clara, buzo verde azulado, pantalón azul, zapatos oliva; sostiene una hoja",
+  "pose": "De pie, hoja con las dos manos a la altura de la panza; mira a la derecha, no a la hoja; se ven los pies",
+  "colores": "mostaza, verde azulado, azul, oliva, gris",
+  "ancho": 588,
+  "alto": 1100,
+  "cuidados": "piel mostaza y barba celeste teñidas a tono natural; queda un reflejo amarillento muy leve alrededor de las manos; la hoja es chica",
+  "usos": []
+ },
+ {
+  "nombre": "hombre-sentado-de-espaldas-leyendo",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "hombre joven de pelo corto castano rojizo, remera naranja rojiza y pantalon celeste, con una hoja en la mano",
+  "pose": "Sentado en el suelo, de espaldas, cabeza hacia la izquierda; no se ve la cara ni los pies",
+  "colores": "naranja rojizo, celeste, castano",
+  "ancho": 587,
+  "alto": 757,
+  "cuidados": "Piel naranja tenida a real; la nuca quedo del color del pelo. Va apoyado en el suelo (sin banco)",
+  "usos": []
+ },
+ {
+  "nombre": "joven-de-espaldas-sentado-lee",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "joven de pelo castaño, remera naranja tostado, short azul, descalzo; lee un libro abierto",
+  "pose": "Sentado de espaldas, mirando a la izquierda hacia el libro; se ve un solo pie, el otro queda tapado",
+  "colores": "naranja tostado, azul, castaño",
+  "ancho": 534,
+  "alto": 693,
+  "cuidados": "mide solo 534x693; piel pasada de dorado a tono natural; borde de abajo del short con leve reflejo marrón de la arena original; las hojas no tienen texto",
+  "usos": []
+ },
+ {
+  "nombre": "joven-lee-hoja-de-pie",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "joven de pelo castaño con flequillo, buzo celeste verdoso, pantalón verde petróleo, zapatillas blancas; sostiene una hoja o celular blanco",
+  "pose": "De pie, objeto con las dos manos al pecho, cabeza agachada, sonríe; de frente mirando abajo; se ven los pies",
+  "colores": "celeste verdoso, verde petróleo, blanco, castaño",
+  "ancho": 473,
+  "alto": 1100,
+  "cuidados": "piel pasada de caqui a tono natural (distinta a la del video ya publicado); el flequillo tapa los ojos",
+  "usos": [
+   "2026-12-24"
+  ]
+ },
+ {
+  "nombre": "joven-leyendo-remera-bordo",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "joven sonriente de pelo castano, remera bordo sobre otra amarilla, pantalon azul petroleo y zapatos claros; lee una hoja celeste",
+  "pose": "De pie, tres cuartos, mira hacia abajo a la derecha; se ven los pies",
+  "colores": "bordo, amarillo, azul petroleo, castano",
+  "ancho": 377,
+  "alto": 1039,
+  "cuidados": "Piel amarilla tenida a real. La cara viene algo borrosa de origen y un zapato es mas oscuro que el otro: mejor en tamano medio",
+  "usos": []
+ },
+ {
+  "nombre": "joven-mochilero-leyendo-de-pie",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "joven de pelo negro con mochila marron grande, remera verde, bermuda oliva y zapatillas blancas; lee una hoja o tableta blanca",
+  "pose": "De pie, tres cuartos, mira hacia abajo a la izquierda; se ven los pies",
+  "colores": "verde, oliva, marron, blanco",
+  "ancho": 248,
+  "alto": 765,
+  "cuidados": "Chico: 765 px de alto, no agrandar. Piel mostaza tenida a real; hilo verdoso donde la pierna entra en la zapatilla. Reflejo amarillento leve en las suelas",
+  "usos": []
+ },
+ {
+  "nombre": "joven-pensando-con-carta-pantalon-verde",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "joven de pelo castano, buzo amarillo, pantalon verde oscuro y zapatillas blancas, con una hoja blanca en la mano",
+  "pose": "De pie, tres cuartos, dedo en la boca pensando, mira a la izquierda; se ven los pies",
+  "colores": "amarillo, verde oscuro, castano, blanco",
+  "ancho": 235,
+  "alto": 911,
+  "cuidados": "Dedo tenido al color de la mano. Boca en forma de punto. Figura angosta (239 px de ancho)",
+  "usos": [
+   "2026-11-30"
+  ]
+ },
+ {
+  "nombre": "joven-piensa-buzo-rojo",
+  "tipo": "personajes",
+  "estilo": "plastilina",
+  "que_se_ve": "joven de pelo negro corto, buzo rojo, pantalón beige",
+  "pose": "de pie, mano en el mentón, duda, mira arriba a la izquierda, se ven los pies",
+  "colores": "rojo, beige, blanco",
+  "ancho": 188,
+  "alto": 595,
+  "cuidados": "603 px de alto",
+  "usos": [
+   "2026-12-17"
+  ]
+ },
+ {
+  "nombre": "joven-rodete-con-mochila",
+  "tipo": "personajes",
+  "estilo": "plastilina",
+  "que_se_ve": "joven de rodete, buzo naranja, pantalón gris y mochila, con un papel enrollado",
+  "pose": "de pie, de frente, sonríe, se ven los pies",
+  "colores": "naranja, gris, negro",
+  "ancho": 266,
+  "alto": 561,
+  "cuidados": "567 px de alto",
+  "usos": [
+   "2026-12-09"
+  ]
+ },
+ {
+  "nombre": "mujer-brazos-en-alto-buzo-amarillo",
+  "tipo": "personajes",
+  "estilo": "plastilina",
+  "que_se_ve": "mujer de rulos negros, buzo amarillo, jean",
+  "pose": "de pie, brazos en alto, ojos cerrados, contenta, se ven los pies",
+  "colores": "amarillo, azul",
+  "ancho": 256,
+  "alto": 587,
+  "cuidados": "598 px de alto",
+  "usos": [
+   "2026-12-11"
+  ]
+ },
+ {
+  "nombre": "mujer-brazos-en-alto-festejando",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "mujer joven de rulos negros, buzo amarillo claro, pantalon turquesa y zapatillas blancas",
+  "pose": "De pie, de frente, brazos en alto y ojos cerrados, contenta; se ven los pies",
+  "colores": "amarillo claro, turquesa, negro, blanco",
+  "ancho": 502,
+  "alto": 660,
+  "cuidados": "Chica: 660 px de alto, no agrandar. Manos simplificadas (tipo manopla)",
+  "usos": []
+ },
+ {
+  "nombre": "mujer-campera-coral-de-pie",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "mujer adulta de rulos negros, campera coral larga con cuello alto, pantalon celeste arremangado y zapatillas blancas",
+  "pose": "De pie, de frente, brazos a los costados, sonrie y mira al frente; se ven los pies",
+  "colores": "coral, celeste, blanco, negro",
+  "ancho": 653,
+  "alto": 1100,
+  "cuidados": "Pelo verde azulado tenido a negro y piel a un marron mas natural (en el video ya usado eran los originales)",
+  "usos": [
+   "2026-12-18"
+  ]
+ },
+ {
+  "nombre": "mujer-lentes-leyendo-buzo-celeste",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "mujer joven de lentes blancos, pelo negro con cola, buzo celeste, pantalon gris claro y zapatos naranjas; lee una hoja blanca",
+  "pose": "De pie, tres cuartos, mira hacia abajo a la izquierda; se ven los pies",
+  "colores": "celeste, gris claro, naranja, negro",
+  "ancho": 473,
+  "alto": 1100,
+  "cuidados": "Piel mostaza tenida a real (en el video ya usado estaba mostaza)",
+  "usos": [
+   "2026-12-31"
+  ]
+ },
+ {
+  "nombre": "mujer-leyendo-pollera-a-lunares",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "mujer adulta robusta de pelo negro corto, musculosa naranja, pollera naranja con lunares blancos y ojotas rojas; sostiene una carta",
+  "pose": "De pie, de frente, carta contra el pecho, ojos cerrados y sonrisa; se ven los pies",
+  "colores": "naranja, blanco, rojo, negro",
+  "ancho": 539,
+  "alto": 1092,
+  "cuidados": "Piel roja tenida a real, pelo azul a negro; se borro un rulito suelto junto a la boca",
+  "usos": []
+ },
+ {
+  "nombre": "mujer-pensando-conjunto-amarillo",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "mujer joven de pelo castano ondulado, buzo y pantalon mostaza, cuello blanco y zapatillas blancas",
+  "pose": "De pie, tres cuartos, dedo en la boca pensando, mira al frente y a la izquierda; se ven los pies",
+  "colores": "mostaza, castano, blanco",
+  "ancho": 451,
+  "alto": 973,
+  "cuidados": "Nariz amarilla del dibujo original; zapatillas con reflejo celeste",
+  "usos": [
+   "2026-11-20"
+  ]
+ },
+ {
+  "nombre": "mujer-pescando-en-el-muelle",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "mujer de pelo castano oscuro, campera y botas amarillas, pantalon celeste, con cana de pescar, sobre un muelle celeste de cuatro postes",
+  "pose": "Sentada en el muelle, casi de espaldas, mira a la izquierda; se ve una bota",
+  "colores": "amarillo, celeste, castano",
+  "ancho": 889,
+  "alto": 916,
+  "cuidados": "El hilo baja hasta el poste izquierdo y termina ahi. Postes de largo parejo: tapar las puntas con agua. Piel tenida a real",
+  "usos": []
+ },
+ {
+  "nombre": "mujer-pintora-con-pincel",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "mujer adulta de lentes y pelo castano atado, buzo mostaza, sostiene un pincel",
+  "pose": "de pie, mira al frente, pincel en la mano de la izquierda, se ven los pies",
+  "colores": "mostaza, verde oliva, piel clara, pelo castano",
+  "ancho": 667,
+  "alto": 1092,
+  "cuidados": "piel recoloreada (venia amarilla); el codo de la izquierda llego cortado apenas al borde y se redondeo; calzado del mismo verde que el pantalon",
+  "usos": []
+ },
+ {
+  "nombre": "mujer-rodete-lee-carta",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "mujer joven de lentes redondos y rodete, buzo celeste con cuello alto, lee una hoja",
+  "pose": "de pie, cabeza inclinada, mira hacia abajo a la izquierda, se ven los pies",
+  "colores": "celeste, azul, zapatos rojo coral, piel morena, pelo negro",
+  "ancho": 562,
+  "alto": 1100,
+  "cuidados": "pelo y piel recoloreados (venian azul y naranja fuerte); la coronilla llego cortada al ras, muy poco",
+  "usos": [
+   "2026-11-26"
+  ]
+ },
+ {
+  "nombre": "mujer-rulos-con-celular",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "mujer adulta de rulos oscuros y anteojos amarillos, buzo amarillo, mira un celular",
+  "pose": "de pie, mira hacia abajo a la derecha, se ven los pies",
+  "colores": "amarillo, celeste, zapatillas blancas, piel morena",
+  "ancho": 587,
+  "alto": 1100,
+  "cuidados": "los cristales de los anteojos son blancos en el original",
+  "usos": [
+   "2026-12-28"
+  ]
+ },
+ {
+  "nombre": "mujer-tapado-mostaza",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "mujer joven de pelo castano, tapado mostaza con dos botones, manos vacias",
+  "pose": "de pie, brazos al costado, mira al frente, se ven los pies",
+  "colores": "mostaza, pantalon petroleo, zapatos gris verdoso, piel clara, pelo castano",
+  "ancho": 495,
+  "alto": 1100,
+  "cuidados": "piel y pelo recoloreados (venian amarillo y azul)",
+  "usos": []
+ },
+ {
+  "nombre": "persona-con-paraguas",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "persona con paraguas coral que le tapa la cara, buzo verde azulado, botas rojas",
+  "pose": "de pie, de frente, paraguas en la mano de la derecha, se ven los pies",
+  "colores": "coral, verde azulado, gris azulado, rojo",
+  "ancho": 647,
+  "alto": 1100,
+  "cuidados": "no se ve la cara, solo el menton",
+  "usos": [
+   "2026-12-21"
+  ]
+ },
+ {
+  "nombre": "persona-sentada-ojos-cerrados",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "persona joven de rulos oscuros, buzo amarillo claro, descalza, tranquila",
+  "pose": "sentada con las rodillas juntas, vista un poco desde arriba, ojos cerrados, de frente, se ven los pies",
+  "colores": "amarillo claro, azul petroleo, piel morena",
+  "ancho": 346,
+  "alto": 718,
+  "cuidados": "manos y pies recoloreados (venian amarillos); el puno de la manga es una linea agregada; esta vista desde arriba, apoya mejor sobre arena que sobre un banco",
+  "usos": []
+ },
+ {
+  "nombre": "pescador-en-bote",
+  "tipo": "personajes",
+  "estilo": "suave",
+  "que_se_ve": "pescador de barba blanca con sombrero y abrigo amarillos, rema en un bote rojo",
+  "pose": "sentado en el bote, de frente, remo hacia la derecha, no se ven los pies",
+  "colores": "amarillo, rojo, blanco",
+  "ancho": 604,
+  "alto": 564,
+  "cuidados": "sin ojos: se borro un punto rojo suelto en la cara; el borde de abajo del bote es ondulado porque estaba en el agua, conviene taparlo con olas; remo cortado donde entraba al agua",
+  "usos": [
+   "2026-11-25"
+  ]
+ },
+ {
+  "nombre": "alga-celeste-en-maceta-coral",
+  "tipo": "playa",
+  "estilo": "suave",
+  "que_se_ve": "algas con hojitas sobre una piedra coral",
+  "pose": "de frente",
+  "colores": "celeste y coral",
+  "ancho": 509,
+  "alto": 757,
+  "cuidados": "solo bajo el agua; tapar la sombra de abajo con arena",
+  "usos": [
+   "2026-12-07"
+  ]
+ },
+ {
+  "nombre": "algas-enredadas",
+  "tipo": "playa",
+  "estilo": "suave",
+  "que_se_ve": "maraña de algas en cintas con bolitas",
+  "pose": "vista de frente, forma ovalada, con huecos transparentes",
+  "colores": "verde oliva, verde gris, mostaza",
+  "ancho": 1100,
+  "alto": 791,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "caracol-de-mar",
+  "tipo": "playa",
+  "estilo": "suave",
+  "que_se_ve": "caparazón de caracol en espiral, sin animal",
+  "pose": "apoyado, abertura a la derecha",
+  "colores": "verde agua",
+  "ancho": 780,
+  "alto": 647,
+  "cuidados": "el borde de abajo tiene un reflejo oliva leve de la base que tenía",
+  "usos": []
+ },
+ {
+  "nombre": "caracol-rayado",
+  "tipo": "playa",
+  "estilo": "suave",
+  "que_se_ve": "caracol con caparazón en espiral y antenas cortas",
+  "pose": "visto de frente",
+  "colores": "crema y tostado",
+  "ancho": 918,
+  "alto": 1100,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "castillo-de-arena",
+  "tipo": "playa",
+  "estilo": "plastilina",
+  "que_se_ve": "castillo de arena con tres banderines",
+  "pose": "de frente",
+  "colores": "arena y rojo",
+  "ancho": 315,
+  "alto": 292,
+  "cuidados": "mide 323 px: usar chico",
+  "usos": [
+   "2026-12-15"
+  ]
+ },
+ {
+  "nombre": "concha-coral",
+  "tipo": "playa",
+  "estilo": "suave",
+  "que_se_ve": "concha de vieira con estrías",
+  "pose": "parada, de frente",
+  "colores": "coral",
+  "ancho": 719,
+  "alto": 640,
+  "cuidados": "el borde de arriba toca el límite del original: queda apenas plano",
+  "usos": [
+   "2026-12-03"
+  ]
+ },
+ {
+  "nombre": "coral-celeste",
+  "tipo": "playa",
+  "estilo": "suave",
+  "que_se_ve": "coral de varias ramas con puntitos en relieve",
+  "pose": "parado, de frente",
+  "colores": "celeste verdoso",
+  "ancho": 798,
+  "alto": 743,
+  "cuidados": "abajo termina en borde irregular (iba clavado en arena): conviene hundirlo un poco en la arena",
+  "usos": []
+ },
+ {
+  "nombre": "cuatro-rocas-grises",
+  "tipo": "playa",
+  "estilo": "suave",
+  "que_se_ve": "cuatro piedras redondas grises juntas",
+  "pose": "agrupadas, vistas de frente o de arriba",
+  "colores": "gris",
+  "ancho": 1068,
+  "alto": 1100,
+  "cuidados": "son muy esféricas; las cuatro van en una sola pieza",
+  "usos": []
+ },
+ {
+  "nombre": "muelle-de-madera",
+  "tipo": "playa",
+  "estilo": "suave",
+  "que_se_ve": "muelle de tablas claras con ocho postes",
+  "pose": "visto de arriba en diagonal, va de arriba a la izquierda a abajo a la derecha",
+  "colores": "madera clara y beige",
+  "ancho": 996,
+  "alto": 566,
+  "cuidados": "sin agua debajo: apoyarlo sobre el mar; el canto de las tablas y los postes tienen un borde apenas irregular",
+  "usos": []
+ },
+ {
+  "nombre": "pato-en-salvavidas",
+  "tipo": "playa",
+  "estilo": "suave",
+  "que_se_ve": "pato mostaza dentro de un salvavidas blanco y rojo",
+  "pose": "de costado, mira a la derecha",
+  "colores": "mostaza, blanco, rojo",
+  "ancho": 559,
+  "alto": 567,
+  "cuidados": "mediano: 559 px; el salvavidas conserva abajo un reflejo amarillo de la base",
+  "usos": []
+ },
+ {
+  "nombre": "roca-marron",
+  "tipo": "playa",
+  "estilo": "suave",
+  "que_se_ve": "piedra redonda con percebes",
+  "pose": "de frente",
+  "colores": "marrón",
+  "ancho": 1100,
+  "alto": 1065,
+  "cuidados": "",
+  "usos": []
+ },
+ {
+  "nombre": "roca-oscura-con-musgo",
+  "tipo": "playa",
+  "estilo": "suave",
+  "que_se_ve": "piedra con musgo arriba",
+  "pose": "de frente",
+  "colores": "gris oscuro y verde",
+  "ancho": 1037,
+  "alto": 1100,
+  "cuidados": "",
+  "usos": []
+ }
+]

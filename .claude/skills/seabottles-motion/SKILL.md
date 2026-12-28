@@ -6,9 +6,9 @@ description: Crear o modificar animaciones de motion graphics de Seabottles para
 # Seabottles Motion — cómo trabajar en este proyecto
 
 Este proyecto es una fábrica de animaciones cortas para difundir Seabottles. Todo se hace con Remotion
-(React → MP4). Los assets ilustrados se modelan en 3D con código en el taller de arcilla (`arcilla/taller/`) y
-se guardan como PNG en `public/capas/` o `public/elementos/`. **Ya no se usa Recraft** (Fer da de baja la cuenta,
-27/12/2026); las piezas de Recraft que ya están en el repo se siguen usando.
+(React → MP4). Los assets ilustrados se buscan primero en `arcilla/reutilizables/` (136 piezas de Fer ya recortadas; leer su LEEME) y
+solo si no hay una que sirva se modelan en 3D con código en el taller de arcilla (`arcilla/taller/`). Se
+guardan como PNG en `public/capas/` o `public/elementos/`. **Ya no se genera nada en Recraft** (Fer da de baja la cuenta).
 
 ## Reglas de la casa (no negociables)
 
@@ -24,8 +24,9 @@ se guardan como PNG en `public/capas/` o `public/elementos/`. **Ya no se usa Rec
   un color nuevo, agregarlo ahí con nombre, no inline.
 - Zonas seguras: texto importante entre el 12 % y el 78 % de la altura en 9:16 (abajo van los botones
   de Reels/TikTok, a la derecha la columna de íconos). Nada de texto pegado a los bordes.
-- Todo elemento visual nuevo (objeto, personaje, escenario) se modela en 3D en el taller de arcilla
-  (leer `arcilla/taller/LEEME.md`), **no se dibuja como SVG** ni se genera en Recraft. Los fondos,
+- Todo elemento visual (objeto, personaje, escenario) sale primero del catálogo `arcilla/reutilizables/`; si ahí no hay
+  uno que sirva, se modela en 3D en el taller de arcilla (leer `arcilla/taller/LEEME.md`). **No se dibuja como SVG** ni se
+  genera en Recraft. No mezclar en un mismo video personajes del catálogo y del taller. Los fondos,
   gradientes, sol, nubes, estrellas y tipografía sí van en código.
 - **Cada elemento tiene que tener sentido en la escena** (regla de Fer, 23/10/2026): lo que vuela va
   por el cielo, lo que nada sale del agua, lo que flota va sobre las olas. Nada de íconos de la app,

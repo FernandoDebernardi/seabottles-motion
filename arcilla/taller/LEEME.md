@@ -4,6 +4,9 @@ Desde el 27/12/2026 las piezas de los videos se modelan acá, con Blender como l
 porque se da de baja la cuenta de Recraft. No usa ninguna cuenta ni gasta créditos.
 Cada pieza sale como PNG con fondo transparente y se usa en `assets/` igual que antes.
 
+**Antes de venir acá, mirar `arcilla/reutilizables/`** (decisión de Fer del 28/12/2026): primero se reutilizan sus piezas y el taller hace solo
+lo que falte. Si un guion necesita aunque sea una persona del taller, toda la gente y la botella de ese video son del taller.
+
 ![Catálogo](catalogo.jpg)
 
 ## Preparar (una vez por corrida, cerca de 1 minuto)
@@ -28,7 +31,7 @@ Con varias piezas, correr 4 a la vez con `HILOS=1`. Probar siempre chico primero
 ## Inventar piezas para cada guion
 
 `piezas/` trae el catálogo ya hecho en tamaño final. Sirve de fondo (olas, arena, sol, nubes, faro) y de referencia, pero
-**los personajes y objetos de cada video se hacen nuevos** (regla de Fer: no reutilizar siempre las mismas imágenes; lo único
+**los personajes que se modelan acá se hacen nuevos para cada video** (regla de Fer: no reutilizar siempre las mismas imágenes; lo único
 que se repite es la botella). Escribir un `piezas.py` dentro de la carpeta del video:
 
 ```python
@@ -61,7 +64,7 @@ Para objetos, `pieza_objeto(nombre, función, centro_x, centro_z, ancho, alto)`;
 ## Cuidados
 
 - **La botella es una sola en todo el video:** la del taller (`botella_parada`, `botella_flota`, `botella_vacia`, o la que lleva la
-  persona). No mezclarla con `assets/botella*.png`, que es la de Recraft.
+  persona). No mezclarla con `assets/botella*.png` ni con la de `reutilizables/`, que es la de Recraft.
 - En el agua la botella va acostada y con una ola por delante, nunca parada ni entera sobre el mar.
 - Mirar cada pieza sobre un fondo de color liso antes de usarla: manos que se hunden en la ropa, objetos que no tocan la mano,
   bordes cortados por el cuadro.

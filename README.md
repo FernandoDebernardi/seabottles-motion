@@ -1,7 +1,7 @@
 # Seabottles Motion
 
 Animaciones de motion graphics para difundir Seabottles en redes, hechas con
-[Remotion](https://www.remotion.dev) y piezas de arcilla en 3D hechas con código (`arcilla/taller/`; hasta 2026, de Recraft). Primera pieza: **La botella del día**
+[Remotion](https://www.remotion.dev) y piezas de arcilla: las de Fer ya recortadas (`arcilla/reutilizables/`) y, si falta algo, en 3D con código (`arcilla/taller/`). Primera pieza: **La botella del día**
 (9:16 para Reels/TikTok/Historias y 1:1 para el feed).
 
 ## Instalación en tu computadora (una sola vez)
@@ -67,4 +67,4 @@ Metricool. Los videos quedan en `videos/` para que Metricool los descargue por e
 
 ## Costo por pieza
 
-Animar y renderizar no cuesta nada. Las capas nuevas tampoco: se modelan en `arcilla/taller/`, sin créditos.
+Animar y renderizar no cuesta nada. Las capas nuevas tampoco: salen de `arcilla/reutilizables/` o se modelan en `arcilla/taller/`, sin créditos.

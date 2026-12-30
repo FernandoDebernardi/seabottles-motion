@@ -1,0 +1,13 @@
+{
+  "texto": "¿Cómo hizo un clavo para sacar otro clavo? Te juro que esta pregunta no me deja dormir por las noches",
+  "mar_clave": "secretos",
+  "pais": "Argentina",
+  "bandera": "🇦🇷",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "arena", "sello": "ancla", "tinta": "lima", "cordel": "yute", "etiqueta": "ancla"},
+  "origen": "Lanzada desde Argentina",
+  "clima": "despejado",
+  "momento": "noche",
+  "respuesta": {"texto": "Mi abuela decía que era un clavo con mucha fe. Ahora yo tampoco voy a poder dormir pensando en eso.", "pais": "Chile", "bandera_codigo": "cl"},
+  "animo": "juguetona",
+  "semilla": "2026-12-30:gxvh2wmfjshk"
+}

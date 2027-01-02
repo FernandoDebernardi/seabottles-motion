@@ -1,0 +1,13 @@
+{
+  "texto": "Mi gato, aquí al lado durmiendo plácidamente sobre mi escritorio",
+  "mar_clave": "suenos",
+  "pais": "Argentina",
+  "bandera": "🇦🇷",
+  "deco": {"mata": true, "tapa": "corcho", "paper": "cuadros", "sello": "granola", "tinta": "mar", "cordel": "lazoazul", "etiqueta": "ola"},
+  "origen": "Lanzada desde Argentina",
+  "clima": "despejado",
+  "momento": "atardecer",
+  "respuesta": {"texto": "El mío hace lo mismo, pero justo encima del teclado cuando más lo necesito. Dale una caricia de mi parte", "pais": "Colombia", "bandera_codigo": "co"},
+  "animo": "calma",
+  "semilla": "2027-01-02:v6vgswnm9crb"
+}

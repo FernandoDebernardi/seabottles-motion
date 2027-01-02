@@ -203,5 +203,10 @@
   "pieza": "2027-01-01",
   "pista": "calma-04",
   "animo": "calma"
+ },
+ {
+  "pieza": "2027-01-02",
+  "pista": "calma-06",
+  "animo": "calma"
  }
 ]
